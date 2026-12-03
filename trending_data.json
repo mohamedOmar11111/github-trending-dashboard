@@ -1,9 +1,508 @@
 {
-  "last_updated": "2026-12-02T00:33:39.139726",
-  "total_repos": 4160,
-  "total_dates": 141,
+  "last_updated": "2026-12-03T05:45:04.066342",
+  "total_repos": 4190,
+  "total_dates": 142,
   "total_unique_languages": 41,
   "repos": [
+    {
+      "name": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "stars": 5792,
+      "language": "Rust",
+      "created": "2026-11-27",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "stars": 1844,
+      "language": "Go",
+      "created": "2026-11-28",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": 1676,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "stars": 1587,
+      "language": "Rust",
+      "created": "2026-11-28",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1159,
+      "language": "TypeScript",
+      "created": "2026-11-30",
+      "topics": [
+        "blockchain",
+        "cli",
+        "cryptocurrency",
+        "defi",
+        "ethereum",
+        "market-data",
+        "open-source",
+        "solana",
+        "trading",
+        "typescript"
+      ],
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "stars": 1130,
+      "language": "GLSL",
+      "created": "2026-11-27",
+      "topics": [
+        "computer-graphics",
+        "fragment-shader",
+        "glsl",
+        "procedural-generation",
+        "procedural-materials",
+        "raymarching",
+        "shaders",
+        "signed-distance-functions",
+        "volume-rendering",
+        "webgl2"
+      ],
+      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ZiZc3/VI-Patch",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "stars": 1117,
+      "language": "C",
+      "created": "2026-11-27",
+      "topics": [],
+      "description": "VI patches for PS5",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": 1053,
+      "language": "C++",
+      "created": "2026-12-02",
+      "topics": [],
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "eikkapine/jaxe",
+      "url": "https://github.com/eikkapine/jaxe",
+      "stars": 1030,
+      "language": "Rust",
+      "created": "2026-11-27",
+      "topics": [],
+      "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 991,
+      "language": "C",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "stars": 945,
+      "language": "HTML",
+      "created": "2026-12-01",
+      "topics": [],
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "dazacode/vilauncher",
+      "url": "https://github.com/dazacode/vilauncher",
+      "stars": 931,
+      "language": "Rust",
+      "created": "2026-11-27",
+      "topics": [
+        "game-tools",
+        "gta",
+        "launcher",
+        "rockstar",
+        "rockstar-games",
+        "rockstargames",
+        "rust",
+        "tauri",
+        "windows"
+      ],
+      "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "stars": 782,
+      "language": "TypeScript",
+      "created": "2026-11-30",
+      "topics": [
+        "depth-estimation",
+        "photo-gallery",
+        "vgpu",
+        "webcomponents",
+        "webgl",
+        "webgpu"
+      ],
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "stars": 768,
+      "language": "Python",
+      "created": "2026-11-29",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "stars": 628,
+      "language": "Rust",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "Truss is a programming language designed for agent-written software",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Root0ne/gguf-radar",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "stars": 628,
+      "language": "Python",
+      "created": "2026-11-27",
+      "topics": [
+        "ai-security",
+        "gguf",
+        "llm-security",
+        "malware-analysis",
+        "safetensors",
+        "supply-chain-security",
+        "yara"
+      ],
+      "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ReTerryDavis/ReVIctory",
+      "url": "https://github.com/ReTerryDavis/ReVIctory",
+      "stars": 605,
+      "language": "Rust",
+      "created": "2026-11-27",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "forguse/ref-to-pptx-skill",
+      "url": "https://github.com/forguse/ref-to-pptx-skill",
+      "stars": 542,
+      "language": "Python",
+      "created": "2026-11-28",
+      "topics": [],
+      "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "stars": 533,
+      "language": "Go",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "stars": 530,
+      "language": "JavaScript",
+      "created": "2026-11-29",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ],
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "date": "2026-12-03",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "KeyStormFluctuate/PClabs",
+      "url": "https://github.com/KeyStormFluctuate/PClabs",
+      "stars": 140,
+      "language": "Python",
+      "created": "2026-12-03",
+      "topics": [
+        "gta-vi-pc"
+      ],
+      "description": "",
+      "date": "2026-12-03",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "violetgeyser/Marvel-Rivals-Cheat",
+      "url": "https://github.com/violetgeyser/Marvel-Rivals-Cheat",
+      "stars": 90,
+      "language": "C++",
+      "created": "2026-12-03",
+      "topics": [
+        "marvel-rivals-cheat"
+      ],
+      "description": "Marvel Rivals Cheat — Windows 10 / 11 (x64) standalone package and configuration workspace",
+      "date": "2026-12-03",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "CabbirdAP/Kibo",
+      "url": "https://github.com/CabbirdAP/Kibo",
+      "stars": 41,
+      "language": "C++",
+      "created": "2026-12-03",
+      "topics": [
+        "azur-promilia",
+        "azurpromilia",
+        "unity"
+      ],
+      "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+      "date": "2026-12-03",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Jeremy200045/XuperTV-webOS-Desktop",
+      "url": "https://github.com/Jeremy200045/XuperTV-webOS-Desktop",
+      "stars": 15,
+      "language": "CSS",
+      "created": "2026-12-03",
+      "topics": [],
+      "description": "XuperTV para Windows (base 3.1.97) sin emulador: Modo Fluido 1080p (sin 4K), aceleración GPU D3D11/NV12 sin microcortes, barra unificada para mouse (velocidad 0.75x-4x, subtítulos, adelanto libre, pantalla completa), catálogo completo (+9.800 títulos) y TV en vivo con 245 canales de Argentina.",
+      "date": "2026-12-03",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "soniciso1/CivSwitchFS-kaiHEN-Safe-Edition",
+      "url": "https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition",
+      "stars": 11,
+      "language": "C#",
+      "created": "2026-12-03",
+      "topics": [],
+      "description": "One-click Windows installer for CivSwitchFS-kaiHEN: ESP32 feeder firmware, SD card writer, Pico flasher",
+      "date": "2026-12-03",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": 13213,
+      "language": "Rust",
+      "created": "2026-11-16",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "date": "2026-12-03",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "stars": 10888,
+      "language": "JavaScript",
+      "created": "2026-11-07",
+      "topics": [
+        "android",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "old-phone",
+        "smart-stack",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
+      ],
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "date": "2026-12-03",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "huami1314/GestaltX",
+      "url": "https://github.com/huami1314/GestaltX",
+      "stars": 9263,
+      "language": "Swift",
+      "created": "2026-11-09",
+      "topics": [],
+      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "date": "2026-12-03",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "xcl-dev/xcl",
+      "url": "https://github.com/xcl-dev/xcl",
+      "stars": 9067,
+      "language": "Rust",
+      "created": "2026-11-20",
+      "topics": [
+        "d3d12",
+        "gdk",
+        "rdna2",
+        "xbox"
+      ],
+      "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+      "date": "2026-12-03",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "stars": 8208,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "topics": [],
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "date": "2026-12-03",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
@@ -70241,6 +70740,15 @@
     }
   ],
   "metadata": {
+    "2026-12-03": {
+      "ai_relevant_count": 10,
+      "top_ai_pick": {
+        "name": "QuixiAI/nvdriver",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "stars": 5792,
+        "description": ""
+      }
+    },
     "2026-12-02": {
       "ai_relevant_count": 9,
       "top_ai_pick": {
@@ -71508,9 +72016,13 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1169,
-      "total_stars": 5553323,
+      "count": 1173,
+      "total_stars": 5555401,
       "repos": [
+        "wespreadjam/openaeo",
+        "Root0ne/gguf-radar",
+        "forguse/ref-to-pptx-skill",
+        "KeyStormFluctuate/PClabs",
         "gary23w/f-ck_data_brokers",
         "stonemillkeystone33/nsp-box-emulator-x64",
         "oatraven/pro-tools-audio-x64",
@@ -72683,9 +73195,11 @@
       ]
     },
     "TypeScript": {
-      "count": 707,
-      "total_stars": 7898762,
+      "count": 709,
+      "total_stars": 7900703,
       "repos": [
+        "Wangdev0/ebti",
+        "antfu/img-auto-parallax",
         "Wangdev0/ebti",
         "Rishitarun/AgriMitra-AI",
         "nexu-io/opengame",
@@ -73396,9 +73910,12 @@
       ]
     },
     "JavaScript": {
-      "count": 465,
-      "total_stars": 1961452,
+      "count": 468,
+      "total_stars": 1981078,
       "repos": [
+        "mocasus/unprompted",
+        "ersinkoc/phonebox",
+        "4lwayz/portwatch-vi",
         "ersinkoc/phonebox",
         "DeadInternetStudios/100x-engineer-skill",
         "Ercelcan/Comfyui-H3Anim",
@@ -73867,9 +74384,18 @@
       ]
     },
     "Rust": {
-      "count": 375,
-      "total_stars": 3934230,
+      "count": 384,
+      "total_stars": 3968759,
       "repos": [
+        "QuixiAI/nvdriver",
+        "wrong-nebula/forma",
+        "lobomfz/VIctory-xmem",
+        "eikkapine/jaxe",
+        "dazacode/vilauncher",
+        "finiteloop/truss",
+        "ReTerryDavis/ReVIctory",
+        "erkamyaman/rust-anything",
+        "xcl-dev/xcl",
         "QuixiAI/nvdriver",
         "readmet3xt-lab/foxhound",
         "sol1560/Captae",
@@ -74604,9 +75130,10 @@
       ]
     },
     "HTML": {
-      "count": 206,
-      "total_stars": 598120,
+      "count": 207,
+      "total_stars": 599065,
       "repos": [
+        "paipiange/uncensored-nsfw-ai-zh",
         "shahroz-0/robrun-cheat-undetect",
         "ziosatya/rob-run-aim",
         "HoangMinh-sikula/rob-run-mod-trainer",
@@ -74816,9 +75343,10 @@
       ]
     },
     "Swift": {
-      "count": 147,
-      "total_stars": 301608,
+      "count": 148,
+      "total_stars": 310871,
       "repos": [
+        "huami1314/GestaltX",
         "huami1314/GestaltX",
         "Reukix/Reloc",
         "Reukix/Reloc",
@@ -74969,9 +75497,11 @@
       ]
     },
     "C": {
-      "count": 130,
-      "total_stars": 547909,
+      "count": 132,
+      "total_stars": 550017,
       "repos": [
+        "ZiZc3/VI-Patch",
+        "EchoStretch/kstuff-ng",
         "ZiZc3/VI-Patch",
         "EchoStretch/kstuff-ng",
         "HSgod/ps5-fpsunlocker-gta6",
@@ -75105,9 +75635,12 @@
       ]
     },
     "C++": {
-      "count": 129,
-      "total_stars": 562179,
+      "count": 132,
+      "total_stars": 563363,
       "repos": [
+        "mxhm11cr/WSM",
+        "violetgeyser/Marvel-Rivals-Cheat",
+        "CabbirdAP/Kibo",
         "Quill400/windows-image-viewer",
         "mist-8659/windows-mouse-keyboard-sharing-kvm",
         "riveran0226/windows-explorer-blur-mica",
@@ -75240,9 +75773,11 @@
       ]
     },
     "Go": {
-      "count": 113,
-      "total_stars": 167398,
+      "count": 115,
+      "total_stars": 169775,
       "repos": [
+        "Nwflower/Reims-Go",
+        "Futureppo/fuck_baidunetdisk",
         "Nwflower/Reims-Go",
         "sergeijang/windows-11-activator",
         "tylerk9406/forsaken-roblox-script",
@@ -75418,6 +75953,54 @@
         "tonyd2wild/GLM-5.2-QuantTrio-200K-4x-DGX-Spark"
       ]
     },
+    "C#": {
+      "count": 42,
+      "total_stars": 52498,
+      "repos": [
+        "soniciso1/CivSwitchFS-kaiHEN-Safe-Edition",
+        "Leaf82770/windows-mica-backdrop-customizer",
+        "flint63-code/gitdesk-windows",
+        "Loris-593/notebook-fan-control-windows",
+        "leaf7684/windows-modern-media-player",
+        "Ash793318/windows-hardware-monitor",
+        "Leaf82770/windows-mica-backdrop-customizer",
+        "Codelab781/windows-clipboard-sync-manager",
+        "flint63-code/gitdesk-windows",
+        "peak85-sketch/stardew-valley-mod-manager",
+        "peak85-sketch/stardew-valley-mod-manager",
+        "flint63-code/gitdesk-windows",
+        "Umbra9179/clipboard-history-manager-windows",
+        "Umbra9179/clipboard-history-manager-windows",
+        "Umbra9179/clipboard-history-manager-windows",
+        "jhaizhou-ops/S2Arm",
+        "jhaizhou-ops/S2Arm",
+        "jhaizhou-ops/S2Arm",
+        "jhaizhou-ops/S2Arm",
+        "jhaizhou-ops/S2Arm",
+        "jhaizhou-ops/S2Arm",
+        "ahwootech/BRUTAL",
+        "ahwootech/BRUTAL",
+        "ahwootech/BRUTAL",
+        "ahwootech/BRUTAL",
+        "ahwootech/BRUTAL",
+        "CAPCOM-TD-OSS/REDox",
+        "CAPCOM-TD-OSS/REDox",
+        "CAPCOM-TD-OSS/REDox",
+        "CAPCOM-TD-OSS/REDox",
+        "mattxslv/childstream",
+        "angusdevgo/IDM_Pro_Tool",
+        "angusdevgo/IDM_Pro_Tool",
+        "angusdevgo/IDM_Pro_Tool",
+        "angusdevgo/IDM_Pro_Tool",
+        "angusdevgo/IDM_Pro_Tool",
+        "angusdevgo/IDM_Pro_Tool",
+        "Smart-Paocai/VioletToolBox",
+        "Leveetememorialize/gta-6-download-cyberleek",
+        "C-Clarke-Institute/DevOps_Workshop_.NET",
+        "johnclark-lab2093p9/fortnite-macro-2026",
+        "PostmanReminisce/Wisp-VPN"
+      ]
+    },
     "Kotlin": {
       "count": 42,
       "total_stars": 107190,
@@ -75464,53 +76047,6 @@
         "Chuloo/mural",
         "Supersonic/TLPE",
         "sam1am/localdex"
-      ]
-    },
-    "C#": {
-      "count": 41,
-      "total_stars": 52487,
-      "repos": [
-        "Leaf82770/windows-mica-backdrop-customizer",
-        "flint63-code/gitdesk-windows",
-        "Loris-593/notebook-fan-control-windows",
-        "leaf7684/windows-modern-media-player",
-        "Ash793318/windows-hardware-monitor",
-        "Leaf82770/windows-mica-backdrop-customizer",
-        "Codelab781/windows-clipboard-sync-manager",
-        "flint63-code/gitdesk-windows",
-        "peak85-sketch/stardew-valley-mod-manager",
-        "peak85-sketch/stardew-valley-mod-manager",
-        "flint63-code/gitdesk-windows",
-        "Umbra9179/clipboard-history-manager-windows",
-        "Umbra9179/clipboard-history-manager-windows",
-        "Umbra9179/clipboard-history-manager-windows",
-        "jhaizhou-ops/S2Arm",
-        "jhaizhou-ops/S2Arm",
-        "jhaizhou-ops/S2Arm",
-        "jhaizhou-ops/S2Arm",
-        "jhaizhou-ops/S2Arm",
-        "jhaizhou-ops/S2Arm",
-        "ahwootech/BRUTAL",
-        "ahwootech/BRUTAL",
-        "ahwootech/BRUTAL",
-        "ahwootech/BRUTAL",
-        "ahwootech/BRUTAL",
-        "CAPCOM-TD-OSS/REDox",
-        "CAPCOM-TD-OSS/REDox",
-        "CAPCOM-TD-OSS/REDox",
-        "CAPCOM-TD-OSS/REDox",
-        "mattxslv/childstream",
-        "angusdevgo/IDM_Pro_Tool",
-        "angusdevgo/IDM_Pro_Tool",
-        "angusdevgo/IDM_Pro_Tool",
-        "angusdevgo/IDM_Pro_Tool",
-        "angusdevgo/IDM_Pro_Tool",
-        "angusdevgo/IDM_Pro_Tool",
-        "Smart-Paocai/VioletToolBox",
-        "Leveetememorialize/gta-6-download-cyberleek",
-        "C-Clarke-Institute/DevOps_Workshop_.NET",
-        "johnclark-lab2093p9/fortnite-macro-2026",
-        "PostmanReminisce/Wisp-VPN"
       ]
     },
     "Lean": {
@@ -75628,6 +76164,24 @@
         "tybhy/tybhy-workflow"
       ]
     },
+    "CSS": {
+      "count": 12,
+      "total_stars": 7836,
+      "repos": [
+        "Jeremy200045/XuperTV-webOS-Desktop",
+        "aidenleads/css-animation-snippets",
+        "MetaMask-AI/metamask-desktop",
+        "MetaMask-AI/metamask-desktop",
+        "MetaMask-AI/metamask-desktop",
+        "s0xDk/refactoring-ui-skill",
+        "MetaMask-AI/metamask-desktop",
+        "s0xDk/refactoring-ui-skill",
+        "MetaMask-AI/metamask-desktop",
+        "MetaMask-AI/metamask-desktop",
+        "MetaMask-AI/metamask-desktop",
+        "spiritov/ds.css"
+      ]
+    },
     "Objective-C": {
       "count": 12,
       "total_stars": 5813,
@@ -75662,23 +76216,6 @@
         "Faizpi/bank-sampah",
         "Faizpi/bank-sampah",
         "THARUNRAJ15/Student-Expense-Tracker"
-      ]
-    },
-    "CSS": {
-      "count": 11,
-      "total_stars": 7821,
-      "repos": [
-        "aidenleads/css-animation-snippets",
-        "MetaMask-AI/metamask-desktop",
-        "MetaMask-AI/metamask-desktop",
-        "MetaMask-AI/metamask-desktop",
-        "s0xDk/refactoring-ui-skill",
-        "MetaMask-AI/metamask-desktop",
-        "s0xDk/refactoring-ui-skill",
-        "MetaMask-AI/metamask-desktop",
-        "MetaMask-AI/metamask-desktop",
-        "MetaMask-AI/metamask-desktop",
-        "spiritov/ds.css"
       ]
     },
     "Lua": {
@@ -75875,6 +76412,14 @@
         "canonicalise/up"
       ]
     },
+    "GLSL": {
+      "count": 2,
+      "total_stars": 2192,
+      "repos": [
+        "gokayfem/glsl-studies",
+        "gokayfem/glsl-studies"
+      ]
+    },
     "Objective-C++": {
       "count": 2,
       "total_stars": 4486,
@@ -75899,13 +76444,6 @@
         "diinki/linux-antiquity"
       ]
     },
-    "GLSL": {
-      "count": 1,
-      "total_stars": 1062,
-      "repos": [
-        "gokayfem/glsl-studies"
-      ]
-    },
     "Pascal": {
       "count": 1,
       "total_stars": 29,
@@ -75915,6 +76453,11 @@
     }
   },
   "date_stats": {
+    "2026-12-03": {
+      "count": 30,
+      "total_stars": 75207,
+      "ai_count": 0
+    },
     "2026-12-02": {
       "count": 30,
       "total_stars": 85421,
