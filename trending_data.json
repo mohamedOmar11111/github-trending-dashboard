@@ -1,9 +1,535 @@
 {
-  "last_updated": "2026-12-03T05:45:04.066342",
-  "total_repos": 4190,
-  "total_dates": 142,
+  "last_updated": "2026-12-04T06:27:35.784721",
+  "total_repos": 4220,
+  "total_dates": 143,
   "total_unique_languages": 41,
   "repos": [
+    {
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": 5866,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": 2462,
+      "language": "C++",
+      "created": "2026-12-02",
+      "topics": [],
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "stars": 2119,
+      "language": "Go",
+      "created": "2026-11-28",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "stars": 1922,
+      "language": "Rust",
+      "created": "2026-11-28",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1160,
+      "language": "TypeScript",
+      "created": "2026-11-30",
+      "topics": [
+        "blockchain",
+        "cli",
+        "cryptocurrency",
+        "defi",
+        "ethereum",
+        "market-data",
+        "open-source",
+        "solana",
+        "trading",
+        "typescript"
+      ],
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1134,
+      "language": "HTML",
+      "created": "2026-12-01",
+      "topics": [],
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 1062,
+      "language": "C",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "stars": 865,
+      "language": "Go",
+      "created": "2026-11-30",
+      "topics": [
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
+      ],
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "stars": 850,
+      "language": "TypeScript",
+      "created": "2026-11-30",
+      "topics": [
+        "depth-estimation",
+        "photo-gallery",
+        "vgpu",
+        "webcomponents",
+        "webgl",
+        "webgpu"
+      ],
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "stars": 845,
+      "language": "Python",
+      "created": "2026-11-29",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "stars": 831,
+      "language": "Python",
+      "created": "2026-12-02",
+      "topics": [],
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "stars": 774,
+      "language": "Rust",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "Truss is a programming language designed for agent-written software",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "stars": 625,
+      "language": "Python",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "Honeypots that hack the hacking agent back",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "stars": 616,
+      "language": "JavaScript",
+      "created": "2026-11-29",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ],
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Danil0v3s/ui-catalogue",
+      "url": "https://github.com/Danil0v3s/ui-catalogue",
+      "stars": 606,
+      "language": "HTML",
+      "created": "2026-11-29",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 605,
+      "language": "Unknown",
+      "created": "2026-12-03",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "stars": 579,
+      "language": "Rust",
+      "created": "2026-11-28",
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust",
+        "ui"
+      ],
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "forguse/ref-to-pptx-skill",
+      "url": "https://github.com/forguse/ref-to-pptx-skill",
+      "stars": 553,
+      "language": "Python",
+      "created": "2026-11-28",
+      "topics": [],
+      "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "LumineResearch/Lumine2",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "stars": 552,
+      "language": "Python",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "nullmoth/daisy",
+      "url": "https://github.com/nullmoth/daisy",
+      "stars": 537,
+      "language": "C",
+      "created": "2026-11-28",
+      "topics": [],
+      "description": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+      "date": "2026-12-04",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "AvalancheTurkey/Claude-BugHunter-Lite",
+      "url": "https://github.com/AvalancheTurkey/Claude-BugHunter-Lite",
+      "stars": 211,
+      "language": "Unknown",
+      "created": "2026-12-04",
+      "topics": [
+        "ai-security",
+        "bug-bounty",
+        "claude-code",
+        "claude-skills",
+        "fork",
+        "pentesting",
+        "red-team",
+        "security",
+        "skills"
+      ],
+      "description": "Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.",
+      "date": "2026-12-04",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Spymcconnector/hyperframes-studio-plus",
+      "url": "https://github.com/Spymcconnector/hyperframes-studio-plus",
+      "stars": 211,
+      "language": "Unknown",
+      "created": "2026-12-04",
+      "topics": [
+        "ai-video",
+        "ffmpeg",
+        "fork",
+        "html",
+        "hyperframes",
+        "mp4",
+        "remotion-alternative",
+        "typescript",
+        "video-editing",
+        "video-generation"
+      ],
+      "description": "Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets and batch export.",
+      "date": "2026-12-04",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "scarletdonorhovel/kiri-agent-extended",
+      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+      "stars": 211,
+      "language": "Unknown",
+      "created": "2026-12-04",
+      "topics": [
+        "ai-agent",
+        "cli",
+        "coding-agent",
+        "fork",
+        "llm",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+      "date": "2026-12-04",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ForceCarpenterHearth/freellmapi-hub",
+      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+      "stars": 211,
+      "language": "Unknown",
+      "created": "2026-12-04",
+      "topics": [
+        "ai-gateway",
+        "api-gateway",
+        "fork",
+        "free-llm",
+        "llm",
+        "llm-proxy",
+        "openai-api",
+        "openai-compatible",
+        "proxy",
+        "self-hosted",
+        "typescript"
+      ],
+      "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+      "date": "2026-12-04",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "sunlegendtape/claude-mem-plus",
+      "url": "https://github.com/sunlegendtape/claude-mem-plus",
+      "stars": 211,
+      "language": "Unknown",
+      "created": "2026-12-04",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "claude-code",
+        "claude-mem",
+        "codex",
+        "context-engineering",
+        "developer-tools",
+        "fork",
+        "local-first",
+        "memory",
+        "typescript"
+      ],
+      "description": "Enhanced community fork of claude-mem — persistent memory across sessions for every AI coding agent, with local-only mode, encrypted stores and multi-agent memory scopes.",
+      "date": "2026-12-04",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": 13573,
+      "language": "Rust",
+      "created": "2026-11-16",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "date": "2026-12-04",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "stars": 11535,
+      "language": "JavaScript",
+      "created": "2026-11-07",
+      "topics": [
+        "android",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "old-phone",
+        "smart-stack",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
+      ],
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "date": "2026-12-04",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "huami1314/GestaltX",
+      "url": "https://github.com/huami1314/GestaltX",
+      "stars": 9292,
+      "language": "Swift",
+      "created": "2026-11-09",
+      "topics": [],
+      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "date": "2026-12-04",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "stars": 8380,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "topics": [],
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "date": "2026-12-04",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Hut-hzf/ung220z-tool",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "stars": 7200,
+      "language": "Python",
+      "created": "2026-11-15",
+      "topics": [],
+      "description": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+      "date": "2026-12-04",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "QuixiAI/nvdriver",
       "url": "https://github.com/QuixiAI/nvdriver",
@@ -70740,6 +71266,15 @@
     }
   ],
   "metadata": {
+    "2026-12-04": {
+      "ai_relevant_count": 12,
+      "top_ai_pick": {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "stars": 5866,
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+      }
+    },
     "2026-12-03": {
       "ai_relevant_count": 10,
       "top_ai_pick": {
@@ -72016,9 +72551,15 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1173,
-      "total_stars": 5555401,
+      "count": 1179,
+      "total_stars": 5566007,
       "repos": [
+        "wespreadjam/openaeo",
+        "luka0x12/Lyra",
+        "NebuSec/ArtexPot",
+        "forguse/ref-to-pptx-skill",
+        "LumineResearch/Lumine2",
+        "Hut-hzf/ung220z-tool",
         "wespreadjam/openaeo",
         "Root0ne/gguf-radar",
         "forguse/ref-to-pptx-skill",
@@ -73195,9 +73736,11 @@
       ]
     },
     "TypeScript": {
-      "count": 709,
-      "total_stars": 7900703,
+      "count": 711,
+      "total_stars": 7902713,
       "repos": [
+        "Wangdev0/ebti",
+        "antfu/img-auto-parallax",
         "Wangdev0/ebti",
         "antfu/img-auto-parallax",
         "Wangdev0/ebti",
@@ -73910,9 +74453,12 @@
       ]
     },
     "JavaScript": {
-      "count": 468,
-      "total_stars": 1981078,
+      "count": 471,
+      "total_stars": 2001609,
       "repos": [
+        "mocasus/unprompted",
+        "ersinkoc/phonebox",
+        "4lwayz/portwatch-vi",
         "mocasus/unprompted",
         "ersinkoc/phonebox",
         "4lwayz/portwatch-vi",
@@ -74384,9 +74930,14 @@
       ]
     },
     "Rust": {
-      "count": 384,
-      "total_stars": 3968759,
+      "count": 389,
+      "total_stars": 3991473,
       "repos": [
+        "wrong-nebula/forma",
+        "lobomfz/VIctory-xmem",
+        "finiteloop/truss",
+        "DEEIX-AI/cpui",
+        "erkamyaman/rust-anything",
         "QuixiAI/nvdriver",
         "wrong-nebula/forma",
         "lobomfz/VIctory-xmem",
@@ -74774,9 +75325,15 @@
       ]
     },
     "Unknown": {
-      "count": 350,
-      "total_stars": 315212,
+      "count": 356,
+      "total_stars": 316872,
       "repos": [
+        "MiniMax-AI/MiniMax-M4",
+        "AvalancheTurkey/Claude-BugHunter-Lite",
+        "Spymcconnector/hyperframes-studio-plus",
+        "scarletdonorhovel/kiri-agent-extended",
+        "ForceCarpenterHearth/freellmapi-hub",
+        "sunlegendtape/claude-mem-plus",
         "pushery/frontline-api",
         "ALANDVO/avonetics-art-043",
         "janestreet/agent_skills",
@@ -75130,9 +75687,11 @@
       ]
     },
     "HTML": {
-      "count": 207,
-      "total_stars": 599065,
+      "count": 209,
+      "total_stars": 600805,
       "repos": [
+        "paipiange/uncensored-nsfw-ai-zh",
+        "Danil0v3s/ui-catalogue",
         "paipiange/uncensored-nsfw-ai-zh",
         "shahroz-0/robrun-cheat-undetect",
         "ziosatya/rob-run-aim",
@@ -75343,9 +75902,10 @@
       ]
     },
     "Swift": {
-      "count": 148,
-      "total_stars": 310871,
+      "count": 149,
+      "total_stars": 320163,
       "repos": [
+        "huami1314/GestaltX",
         "huami1314/GestaltX",
         "huami1314/GestaltX",
         "Reukix/Reloc",
@@ -75497,9 +76057,11 @@
       ]
     },
     "C": {
-      "count": 132,
-      "total_stars": 550017,
+      "count": 134,
+      "total_stars": 551616,
       "repos": [
+        "EchoStretch/kstuff-ng",
+        "nullmoth/daisy",
         "ZiZc3/VI-Patch",
         "EchoStretch/kstuff-ng",
         "ZiZc3/VI-Patch",
@@ -75635,9 +76197,10 @@
       ]
     },
     "C++": {
-      "count": 132,
-      "total_stars": 563363,
+      "count": 133,
+      "total_stars": 565825,
       "repos": [
+        "mxhm11cr/WSM",
         "mxhm11cr/WSM",
         "violetgeyser/Marvel-Rivals-Cheat",
         "CabbirdAP/Kibo",
@@ -75773,9 +76336,11 @@
       ]
     },
     "Go": {
-      "count": 115,
-      "total_stars": 169775,
+      "count": 117,
+      "total_stars": 172759,
       "repos": [
+        "Nwflower/Reims-Go",
+        "Futureppo/fuck_baidunetdisk",
         "Nwflower/Reims-Go",
         "Futureppo/fuck_baidunetdisk",
         "Nwflower/Reims-Go",
@@ -76453,6 +77018,11 @@
     }
   },
   "date_stats": {
+    "2026-12-04": {
+      "count": 30,
+      "total_stars": 75598,
+      "ai_count": 0
+    },
     "2026-12-03": {
       "count": 30,
       "total_stars": 75207,
