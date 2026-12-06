@@ -1,9 +1,563 @@
 {
-  "last_updated": "2026-12-05T14:47:24.115025",
-  "total_repos": 4249,
-  "total_dates": 144,
-  "total_unique_languages": 41,
+  "last_updated": "2026-12-06T14:46:40.440261",
+  "total_repos": 4278,
+  "total_dates": 145,
+  "total_unique_languages": 42,
   "repos": [
+    {
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "stars": 10789,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "stars": 4241,
+      "language": "HLSL",
+      "created": "2026-12-05",
+      "topics": [],
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": 4139,
+      "language": "C++",
+      "created": "2026-12-02",
+      "topics": [],
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "stars": 2287,
+      "language": "Rust",
+      "created": "2026-12-01",
+      "topics": [],
+      "description": "MCP Filesystem Tools",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "stars": 1692,
+      "language": "Python",
+      "created": "2026-12-02",
+      "topics": [],
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "stars": 1442,
+      "language": "Unknown",
+      "created": "2026-12-04",
+      "topics": [
+        "ai-api",
+        "ai-models",
+        "api-gateway",
+        "artificial-intelligence",
+        "chatbot",
+        "claude",
+        "developer-tools",
+        "free-ai",
+        "free-api",
+        "free-llm",
+        "glm",
+        "gpt",
+        "institute",
+        "institute-of-technology",
+        "llm",
+        "llm-api",
+        "massachusetts-institute-of-technology",
+        "mit",
+        "openai-compatible",
+        "opencode"
+      ],
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "stars": 1413,
+      "language": "Unknown",
+      "created": "2026-12-04",
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ],
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1283,
+      "language": "HTML",
+      "created": "2026-12-01",
+      "topics": [],
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "stars": 1248,
+      "language": "Go",
+      "created": "2026-11-30",
+      "topics": [
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
+      ],
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 1204,
+      "language": "C",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "stars": 1202,
+      "language": "Markdown",
+      "created": "2026-11-30",
+      "topics": [
+        "skills"
+      ],
+      "description": "Making things with agents.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1151,
+      "language": "TypeScript",
+      "created": "2026-11-30",
+      "topics": [
+        "blockchain",
+        "cli",
+        "cryptocurrency",
+        "defi",
+        "ethereum",
+        "market-data",
+        "open-source",
+        "solana",
+        "trading",
+        "typescript"
+      ],
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "stars": 1143,
+      "language": "Python",
+      "created": "2026-12-01",
+      "topics": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr",
+        "ollama",
+        "onvif",
+        "pgvector",
+        "proxmox",
+        "security-camera",
+        "self-hosted",
+        "ubiquiti",
+        "unifi",
+        "unifi-protect",
+        "unraid"
+      ],
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 1082,
+      "language": "Unknown",
+      "created": "2026-12-03",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "stars": 977,
+      "language": "Python",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "Honeypots that hack the hacking agent back",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "stars": 936,
+      "language": "Python",
+      "created": "2026-12-03",
+      "topics": [],
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "stars": 922,
+      "language": "TypeScript",
+      "created": "2026-11-30",
+      "topics": [
+        "depth-estimation",
+        "photo-gallery",
+        "vgpu",
+        "webcomponents",
+        "webgl",
+        "webgpu"
+      ],
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "stars": 853,
+      "language": "Rust",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "Truss is a programming language designed for agent-written software",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "stars": 753,
+      "language": "Python",
+      "created": "2026-12-03",
+      "topics": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ],
+      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "LumineResearch/Lumine2",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "stars": 722,
+      "language": "Python",
+      "created": "2026-11-30",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-06",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "stars": 297,
+      "language": "PowerShell",
+      "created": "2026-12-06",
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ],
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "date": "2026-12-06",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 120,
+      "language": "JavaScript",
+      "created": "2026-12-06",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "date": "2026-12-06",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "huami1314/WCLab",
+      "url": "https://github.com/huami1314/WCLab",
+      "stars": 92,
+      "language": "Objective-C",
+      "created": "2026-12-06",
+      "topics": [],
+      "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "date": "2026-12-06",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Colorsuihaul/Atlasos-Playbook-Windows-Setup",
+      "url": "https://github.com/Colorsuihaul/Atlasos-Playbook-Windows-Setup",
+      "stars": 63,
+      "language": "Unknown",
+      "created": "2026-12-06",
+      "topics": [
+        "atlasos",
+        "atlasos-playbook",
+        "atlasos-playbook-setup",
+        "atlasos-playbook-setup-2026",
+        "backup",
+        "configuration",
+        "configuration-management",
+        "dynamic-loading",
+        "hotkeys",
+        "local-settings",
+        "modules",
+        "playbook-setup",
+        "portable",
+        "profiles",
+        "standalone",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-x64",
+        "x86-64"
+      ],
+      "description": "Atlasos Playbook Setup offers a Windows x64 package with local profiles, optional backups, and configurable access controls.",
+      "date": "2026-12-06",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ConstableTruss5/Rust-External-Menu-x64",
+      "url": "https://github.com/ConstableTruss5/Rust-External-Menu-x64",
+      "stars": 63,
+      "language": "Unknown",
+      "created": "2026-12-06",
+      "topics": [
+        "64-bit",
+        "configuration",
+        "external-menu",
+        "external-overlay",
+        "game-menu",
+        "game-overlay",
+        "hotkeys",
+        "module-loader",
+        "overlay",
+        "portable",
+        "remappable-hotkeys",
+        "rust-external-menu",
+        "rust-external-menu-x64",
+        "rust-game",
+        "rust-menu",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-x64",
+        "x64"
+      ],
+      "description": "Rust External Menu is a portable Windows x64 menu with an optional overlay and remappable hotkeys.",
+      "date": "2026-12-06",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": 14576,
+      "language": "Rust",
+      "created": "2026-11-16",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "date": "2026-12-06",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "stars": 12813,
+      "language": "JavaScript",
+      "created": "2026-11-07",
+      "topics": [
+        "android",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "desk-panel",
+        "dotnet",
+        "home-assistant",
+        "linux",
+        "macos",
+        "old-phone",
+        "smart-stack",
+        "stream-deck",
+        "system-monitor",
+        "tailscale",
+        "webhooks",
+        "widgets",
+        "windows"
+      ],
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "date": "2026-12-06",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "huami1314/GestaltX",
+      "url": "https://github.com/huami1314/GestaltX",
+      "stars": 9373,
+      "language": "Swift",
+      "created": "2026-11-09",
+      "topics": [],
+      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "date": "2026-12-06",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "stars": 8634,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "topics": [],
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "date": "2026-12-06",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
@@ -71819,6 +72373,15 @@
     }
   ],
   "metadata": {
+    "2026-12-06": {
+      "ai_relevant_count": 14,
+      "top_ai_pick": {
+        "name": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "stars": 10789,
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+      }
+    },
     "2026-12-05": {
       "ai_relevant_count": 15,
       "top_ai_pick": {
@@ -73113,9 +73676,15 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1185,
-      "total_stars": 5571887,
+      "count": 1191,
+      "total_stars": 5578110,
       "repos": [
+        "luka0x12/Lyra",
+        "seeARMS/keystone",
+        "NebuSec/ArtexPot",
+        "RX-003/g1-multiline-research",
+        "sarvarbekabdupattoyev/dictator-win",
+        "LumineResearch/Lumine2",
         "luka0x12/Lyra",
         "seeARMS/keystone",
         "wespreadjam/openaeo",
@@ -74304,9 +74873,11 @@
       ]
     },
     "TypeScript": {
-      "count": 714,
-      "total_stars": 7905030,
+      "count": 716,
+      "total_stars": 7907103,
       "repos": [
+        "Wangdev0/ebti",
+        "antfu/img-auto-parallax",
         "Wangdev0/ebti",
         "antfu/img-auto-parallax",
         "vercel-labs/tui",
@@ -75024,9 +75595,12 @@
       ]
     },
     "JavaScript": {
-      "count": 474,
-      "total_stars": 2023047,
+      "count": 477,
+      "total_stars": 2044614,
       "repos": [
+        "HKUDS/Game-Anything",
+        "ersinkoc/phonebox",
+        "4lwayz/portwatch-vi",
         "mocasus/unprompted",
         "ersinkoc/phonebox",
         "4lwayz/portwatch-vi",
@@ -75504,9 +76078,13 @@
       ]
     },
     "Rust": {
-      "count": 393,
-      "total_stars": 4016248,
+      "count": 397,
+      "total_stars": 4044753,
       "repos": [
+        "wrong-nebula/forma",
+        "openai/mcpfs",
+        "finiteloop/truss",
+        "erkamyaman/rust-anything",
         "wrong-nebula/forma",
         "finiteloop/truss",
         "openai/mcpfs",
@@ -75903,9 +76481,14 @@
       ]
     },
     "Unknown": {
-      "count": 364,
-      "total_stars": 320774,
+      "count": 369,
+      "total_stars": 324837,
       "repos": [
+        "rinbayconra1977/mit-institute-free-ai-api",
+        "okimesem1983/blender-ai-mcp-addon",
+        "MiniMax-AI/MiniMax-M4",
+        "Colorsuihaul/Atlasos-Playbook-Windows-Setup",
+        "ConstableTruss5/Rust-External-Menu-x64",
         "MiniMax-AI/MiniMax-M4",
         "GTA-Vl-Port-PC/.github",
         "rinbayconra1977/mit-institute-free-ai-api",
@@ -76273,9 +76856,10 @@
       ]
     },
     "HTML": {
-      "count": 210,
-      "total_stars": 602050,
+      "count": 211,
+      "total_stars": 603333,
       "repos": [
+        "paipiange/uncensored-nsfw-ai-zh",
         "paipiange/uncensored-nsfw-ai-zh",
         "paipiange/uncensored-nsfw-ai-zh",
         "Danil0v3s/ui-catalogue",
@@ -76489,9 +77073,10 @@
       ]
     },
     "Swift": {
-      "count": 150,
-      "total_stars": 329502,
+      "count": 151,
+      "total_stars": 338875,
       "repos": [
+        "huami1314/GestaltX",
         "huami1314/GestaltX",
         "huami1314/GestaltX",
         "huami1314/GestaltX",
@@ -76645,9 +77230,10 @@
       ]
     },
     "C": {
-      "count": 135,
-      "total_stars": 552763,
+      "count": 136,
+      "total_stars": 553967,
       "repos": [
+        "EchoStretch/kstuff-ng",
         "EchoStretch/kstuff-ng",
         "EchoStretch/kstuff-ng",
         "nullmoth/daisy",
@@ -76786,9 +77372,10 @@
       ]
     },
     "C++": {
-      "count": 134,
-      "total_stars": 569376,
+      "count": 135,
+      "total_stars": 573515,
       "repos": [
+        "mxhm11cr/WSM",
         "mxhm11cr/WSM",
         "mxhm11cr/WSM",
         "mxhm11cr/WSM",
@@ -76926,9 +77513,10 @@
       ]
     },
     "Go": {
-      "count": 118,
-      "total_stars": 173815,
+      "count": 119,
+      "total_stars": 175063,
       "repos": [
+        "Futureppo/fuck_baidunetdisk",
         "Futureppo/fuck_baidunetdisk",
         "Nwflower/Reims-Go",
         "Futureppo/fuck_baidunetdisk",
@@ -77301,9 +77889,10 @@
       ]
     },
     "PowerShell": {
-      "count": 14,
-      "total_stars": 28965,
+      "count": 15,
+      "total_stars": 29262,
       "repos": [
+        "atomsprout/vphone-windows",
         "fahsq72lan/dsh-guide-tutor",
         "Arjun-Ingole/hop",
         "Arjun-Ingole/hop",
@@ -77318,6 +77907,25 @@
         "yjh051108/dsh-routing-suite",
         "olicesx/kixparadigm",
         "tybhy/tybhy-workflow"
+      ]
+    },
+    "Objective-C": {
+      "count": 13,
+      "total_stars": 5905,
+      "repos": [
+        "huami1314/WCLab",
+        "pookjw/Clocky",
+        "kolbicz/WQFiles",
+        "kolbicz/WQFiles",
+        "forcequitOS/worse_query",
+        "kolbicz/WQFiles",
+        "forcequitOS/worse_query",
+        "mszhangopopop/SFSymbolReplacer",
+        "sonicloudco/recorder",
+        "0xjohnnydev/FilzaSlop",
+        "nfzerox/VirtualMacOniPad",
+        "nfzerox/VirtualMacOniPad",
+        "nfzerox/VirtualMacOniPad"
       ]
     },
     "CSS": {
@@ -77338,24 +77946,6 @@
         "spiritov/ds.css"
       ]
     },
-    "Objective-C": {
-      "count": 12,
-      "total_stars": 5813,
-      "repos": [
-        "pookjw/Clocky",
-        "kolbicz/WQFiles",
-        "kolbicz/WQFiles",
-        "forcequitOS/worse_query",
-        "kolbicz/WQFiles",
-        "forcequitOS/worse_query",
-        "mszhangopopop/SFSymbolReplacer",
-        "sonicloudco/recorder",
-        "0xjohnnydev/FilzaSlop",
-        "nfzerox/VirtualMacOniPad",
-        "nfzerox/VirtualMacOniPad",
-        "nfzerox/VirtualMacOniPad"
-      ]
-    },
     "PHP": {
       "count": 12,
       "total_stars": 7444,
@@ -77374,6 +77964,23 @@
         "THARUNRAJ15/Student-Expense-Tracker"
       ]
     },
+    "Markdown": {
+      "count": 11,
+      "total_stars": 7938,
+      "repos": [
+        "ibelick/skills",
+        "amitshekhariitbhu/ai-system-design",
+        "amitshekhariitbhu/ai-system-design",
+        "pallavi-shekhar/ai-engineering-interview-questions-company-wise",
+        "amitshekhariitbhu/ai-system-design",
+        "pallavi-shekhar/ai-engineering-interview-questions-company-wise",
+        "cbrock84/headcount",
+        "cbrock84/headcount",
+        "cbrock84/headcount",
+        "cbrock84/headcount",
+        "cbrock84/headcount"
+      ]
+    },
     "Lua": {
       "count": 10,
       "total_stars": 7557,
@@ -77388,22 +77995,6 @@
         "kevinraymond/florilegium",
         "DramaticShape/DramaticShapeVoxelMod",
         "DramaticShape/DramaticShapeVoxelMod"
-      ]
-    },
-    "Markdown": {
-      "count": 10,
-      "total_stars": 6736,
-      "repos": [
-        "amitshekhariitbhu/ai-system-design",
-        "amitshekhariitbhu/ai-system-design",
-        "pallavi-shekhar/ai-engineering-interview-questions-company-wise",
-        "amitshekhariitbhu/ai-system-design",
-        "pallavi-shekhar/ai-engineering-interview-questions-company-wise",
-        "cbrock84/headcount",
-        "cbrock84/headcount",
-        "cbrock84/headcount",
-        "cbrock84/headcount",
-        "cbrock84/headcount"
       ]
     },
     "Solidity": {
@@ -77600,6 +78191,13 @@
         "diinki/linux-antiquity"
       ]
     },
+    "HLSL": {
+      "count": 1,
+      "total_stars": 4241,
+      "repos": [
+        "gamingwithhomie/larp"
+      ]
+    },
     "Pascal": {
       "count": 1,
       "total_stars": 29,
@@ -77609,6 +78207,11 @@
     }
   },
   "date_stats": {
+    "2026-12-06": {
+      "count": 29,
+      "total_stars": 85510,
+      "ai_count": 0
+    },
     "2026-12-05": {
       "count": 29,
       "total_stars": 74650,
