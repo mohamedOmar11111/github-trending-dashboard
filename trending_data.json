@@ -1,9 +1,501 @@
 {
-  "last_updated": "2026-12-07T17:41:31.671829",
-  "total_repos": 4306,
-  "total_dates": 146,
+  "last_updated": "2026-12-08T17:18:30.755488",
+  "total_repos": 4334,
+  "total_dates": 147,
   "total_unique_languages": 42,
   "repos": [
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 13652,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "stars": 11367,
+      "language": "HLSL",
+      "created": "2026-12-05",
+      "topics": [],
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "stars": 5627,
+      "language": "C++",
+      "created": "2026-12-02",
+      "topics": [],
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "stars": 3430,
+      "language": "JavaScript",
+      "created": "2026-12-06",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "stars": 2275,
+      "language": "C++",
+      "created": "2026-12-05",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "stars": 1877,
+      "language": "JavaScript",
+      "created": "2026-12-04",
+      "topics": [],
+      "description": "An Agent Skill for making pixel art games and animations",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "stars": 1866,
+      "language": "Python",
+      "created": "2026-12-02",
+      "topics": [],
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "stars": 1379,
+      "language": "Lean",
+      "created": "2026-12-04",
+      "topics": [],
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "stars": 1260,
+      "language": "Python",
+      "created": "2026-12-05",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "stars": 1245,
+      "language": "PowerShell",
+      "created": "2026-12-06",
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ],
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 1223,
+      "language": "Unknown",
+      "created": "2026-12-03",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "stars": 1178,
+      "language": "Python",
+      "created": "2026-12-03",
+      "topics": [],
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "stars": 1157,
+      "language": "Python",
+      "created": "2026-12-04",
+      "topics": [],
+      "description": "📚 《从零开始设计智能体》",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 1056,
+      "language": "Rust",
+      "created": "2026-12-07",
+      "topics": [],
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "stars": 960,
+      "language": "Rust",
+      "created": "2026-12-03",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "stars": 893,
+      "language": "Rust",
+      "created": "2026-12-04",
+      "topics": [],
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "nvdriver/nvdriver-windows",
+      "url": "https://github.com/nvdriver/nvdriver-windows",
+      "stars": 870,
+      "language": "Rust",
+      "created": "2026-12-03",
+      "topics": [
+        "driver",
+        "gpu",
+        "no-std",
+        "nvdriver",
+        "open-source",
+        "rust",
+        "wddm",
+        "windows"
+      ],
+      "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "stars": 818,
+      "language": "Python",
+      "created": "2026-12-03",
+      "topics": [
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation",
+        "docker",
+        "hermes-agent",
+        "mcp",
+        "telegram",
+        "telegram-bot",
+        "whisper",
+        "windows",
+        "windows-automation"
+      ],
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "shengshu-ai/Vidu-S3",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "stars": 777,
+      "language": "Python",
+      "created": "2026-12-07",
+      "topics": [],
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "BilibiliSponsorBlock/plugin",
+      "url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "stars": 767,
+      "language": "TypeScript",
+      "created": "2026-12-05",
+      "topics": [],
+      "description": "小电视空降助手（Re 复活版？）",
+      "date": "2026-12-08",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "veristack-ai/face-recognition-api-javascript",
+      "url": "https://github.com/veristack-ai/face-recognition-api-javascript",
+      "stars": 242,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "topics": [
+        "anti-spoofing",
+        "api-client",
+        "face-matching",
+        "face-recognition",
+        "face-search",
+        "face-verification",
+        "identity-verification",
+        "javascript",
+        "kyc",
+        "liveness-detection",
+        "nodejs",
+        "veristack"
+      ],
+      "description": "Face recognition API examples for Node.js: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.",
+      "date": "2026-12-08",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "veristack-ai/id-document-verification-api-javascript",
+      "url": "https://github.com/veristack-ai/id-document-verification-api-javascript",
+      "stars": 242,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "topics": [
+        "api-client",
+        "document-liveness",
+        "document-verification",
+        "drivers-license",
+        "id-verification",
+        "javascript",
+        "kyc",
+        "mrz",
+        "nodejs",
+        "ocr",
+        "passport",
+        "veristack"
+      ],
+      "description": "ID document verification API examples for Node.js: OCR, MRZ and barcode reading and document liveness, with a browser demo.",
+      "date": "2026-12-08",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "veristack-ai/id-document-verification-api-python",
+      "url": "https://github.com/veristack-ai/id-document-verification-api-python",
+      "stars": 241,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "topics": [
+        "api-client",
+        "document-liveness",
+        "document-verification",
+        "drivers-license",
+        "id-verification",
+        "kyc",
+        "mrz",
+        "ocr",
+        "passport",
+        "python",
+        "veristack"
+      ],
+      "description": "ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness and CSV batch export.",
+      "date": "2026-12-08",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "veristack-ai/face-recognition-api-python",
+      "url": "https://github.com/veristack-ai/face-recognition-api-python",
+      "stars": 241,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "topics": [
+        "anti-spoofing",
+        "api-client",
+        "face-matching",
+        "face-recognition",
+        "face-search",
+        "face-verification",
+        "identity-verification",
+        "kyc",
+        "liveness-detection",
+        "python",
+        "veristack"
+      ],
+      "description": "Face recognition API examples for Python: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.",
+      "date": "2026-12-08",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "veristack-ai/synthetic-test-documents-api-javascript",
+      "url": "https://github.com/veristack-ai/synthetic-test-documents-api-javascript",
+      "stars": 241,
+      "language": "JavaScript",
+      "created": "2026-12-08",
+      "topics": [
+        "api-client",
+        "id-card-generator",
+        "identity-verification",
+        "javascript",
+        "kyc-testing",
+        "nodejs",
+        "passport-generator",
+        "qa-automation",
+        "synthetic-data",
+        "synthetic-documents",
+        "test-data",
+        "veristack"
+      ],
+      "description": "Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.",
+      "date": "2026-12-08",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": 15196,
+      "language": "Rust",
+      "created": "2026-11-16",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rewrite",
+        "ruby",
+        "rust",
+        "typescript"
+      ],
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "date": "2026-12-08",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "huami1314/GestaltX",
+      "url": "https://github.com/huami1314/GestaltX",
+      "stars": 9439,
+      "language": "Swift",
+      "created": "2026-11-09",
+      "topics": [],
+      "description": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+      "date": "2026-12-08",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "stars": 8914,
+      "language": "JavaScript",
+      "created": "2026-11-21",
+      "topics": [],
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "date": "2026-12-08",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
@@ -72856,6 +73348,15 @@
     }
   ],
   "metadata": {
+    "2026-12-08": {
+      "ai_relevant_count": 12,
+      "top_ai_pick": {
+        "name": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "stars": 13652,
+        "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+      }
+    },
     "2026-12-07": {
       "ai_relevant_count": 14,
       "top_ai_pick": {
@@ -74168,9 +74669,15 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1198,
-      "total_stars": 5584167,
+      "count": 1204,
+      "total_stars": 5591223,
       "repos": [
+        "luka0x12/Lyra",
+        "Covex-Code/covex-neuron",
+        "RX-003/g1-multiline-research",
+        "datawhalechina/how-agentic",
+        "sarvarbekabdupattoyev/dictator-win",
+        "shengshu-ai/Vidu-S3",
         "luka0x12/Lyra",
         "seeARMS/keystone",
         "RX-003/g1-multiline-research",
@@ -75372,9 +75879,10 @@
       ]
     },
     "TypeScript": {
-      "count": 716,
-      "total_stars": 7907103,
+      "count": 717,
+      "total_stars": 7907870,
       "repos": [
+        "BilibiliSponsorBlock/plugin",
         "Wangdev0/ebti",
         "antfu/img-auto-parallax",
         "Wangdev0/ebti",
@@ -76094,9 +76602,17 @@
       ]
     },
     "JavaScript": {
-      "count": 480,
-      "total_stars": 2056848,
+      "count": 488,
+      "total_stars": 2072276,
       "repos": [
+        "HKUDS/Game-Anything",
+        "xikhar/pixelcore",
+        "veristack-ai/face-recognition-api-javascript",
+        "veristack-ai/id-document-verification-api-javascript",
+        "veristack-ai/id-document-verification-api-python",
+        "veristack-ai/face-recognition-api-python",
+        "veristack-ai/synthetic-test-documents-api-javascript",
+        "4lwayz/portwatch-vi",
         "HKUDS/Game-Anything",
         "xikhar/pixelcore",
         "4lwayz/portwatch-vi",
@@ -76580,9 +77096,15 @@
       ]
     },
     "Rust": {
-      "count": 404,
-      "total_stars": 4077434,
+      "count": 410,
+      "total_stars": 4110061,
       "repos": [
+        "wrong-nebula/sculta",
+        "sai2fast/zword",
+        "EL4CTEO/rust-blender-mcp",
+        "DimitriFourny/vibeOS",
+        "nvdriver/nvdriver-windows",
+        "erkamyaman/rust-anything",
         "wrong-nebula/sculta",
         "openai/mcpfs",
         "DimitriFourny/vibeOS",
@@ -76990,9 +77512,10 @@
       ]
     },
     "Unknown": {
-      "count": 372,
-      "total_stars": 327846,
+      "count": 373,
+      "total_stars": 329069,
       "repos": [
+        "MiniMax-AI/MiniMax-M4",
         "okimesem1983/blender-ai-mcp-addon",
         "MiniMax-AI/MiniMax-M4",
         "liebridunin1973/meshmuse",
@@ -77586,9 +78109,10 @@
       ]
     },
     "Swift": {
-      "count": 152,
-      "total_stars": 348289,
+      "count": 153,
+      "total_stars": 357728,
       "repos": [
+        "huami1314/GestaltX",
         "huami1314/GestaltX",
         "huami1314/GestaltX",
         "huami1314/GestaltX",
@@ -77744,9 +78268,11 @@
       ]
     },
     "C++": {
-      "count": 138,
-      "total_stars": 579794,
+      "count": 140,
+      "total_stars": 587696,
       "repos": [
+        "mxhm11cr/WSM",
+        "MiniMax-AI/MFlashKV",
         "mxhm11cr/WSM",
         "MiniMax-AI/MFlashKV",
         "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver",
@@ -78311,9 +78837,10 @@
       ]
     },
     "Lean": {
-      "count": 33,
-      "total_stars": 182273,
+      "count": 34,
+      "total_stars": 183652,
       "repos": [
+        "google-deepmind/formal-papers",
         "google-deepmind/formal-papers",
         "leanprover-community/riemann-hypothesis",
         "leanprover-community/riemann-hypothesis",
@@ -78407,9 +78934,10 @@
       ]
     },
     "PowerShell": {
-      "count": 16,
-      "total_stars": 30112,
+      "count": 17,
+      "total_stars": 31357,
       "repos": [
+        "atomsprout/vphone-windows",
         "atomsprout/vphone-windows",
         "atomsprout/vphone-windows",
         "fahsq72lan/dsh-guide-tutor",
@@ -78642,6 +79170,15 @@
         "BottomKomodoCorridor/youtube-unban"
       ]
     },
+    "HLSL": {
+      "count": 3,
+      "total_stars": 24177,
+      "repos": [
+        "larpcity/larp",
+        "larpcity/larp",
+        "gamingwithhomie/larp"
+      ]
+    },
     "Haskell": {
       "count": 3,
       "total_stars": 4852,
@@ -78676,14 +79213,6 @@
         "c9nny/mirror",
         "c9nny/linnaea",
         "canonicalise/up"
-      ]
-    },
-    "HLSL": {
-      "count": 2,
-      "total_stars": 12810,
-      "repos": [
-        "larpcity/larp",
-        "gamingwithhomie/larp"
       ]
     },
     "GLSL": {
@@ -78727,6 +79256,11 @@
     }
   },
   "date_stats": {
+    "2026-12-08": {
+      "count": 28,
+      "total_stars": 88433,
+      "ai_count": 0
+    },
     "2026-12-07": {
       "count": 28,
       "total_stars": 81665,
