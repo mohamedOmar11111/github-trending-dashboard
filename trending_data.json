@@ -1,9 +1,96 @@
 {
-  "last_updated": "2026-12-08T17:18:30.755488",
-  "total_repos": 4334,
-  "total_dates": 147,
+  "last_updated": "2026-12-09T19:31:22.842811",
+  "total_repos": 4339,
+  "total_dates": 148,
   "total_unique_languages": 42,
   "repos": [
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 1016,
+      "language": "C++",
+      "created": "2026-12-09",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-09",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "facebookresearch/universal-brain",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "stars": 256,
+      "language": "Jupyter Notebook",
+      "created": "2026-12-09",
+      "topics": [],
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "date": "2026-12-09",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "haskaomni/koma-rig",
+      "url": "https://github.com/haskaomni/koma-rig",
+      "stars": 208,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-09",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 192,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "date": "2026-12-09",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "marselnenaj/tachyon",
+      "url": "https://github.com/marselnenaj/tachyon",
+      "stars": 160,
+      "language": "Rust",
+      "created": "2026-12-09",
+      "topics": [
+        "autocomplete",
+        "geocoder",
+        "gis",
+        "openstreetmap",
+        "photon",
+        "rust",
+        "search"
+      ],
+      "description": "A world geocoder in one 2 MB Rust binary. 9.57 GiB planet, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+      "date": "2026-12-09",
+      "section": "daily",
+      "is_ai_dev": false
+    },
     {
       "name": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
@@ -73348,6 +73435,10 @@
     }
   ],
   "metadata": {
+    "2026-12-09": {
+      "ai_relevant_count": 0,
+      "top_ai_pick": null
+    },
     "2026-12-08": {
       "ai_relevant_count": 12,
       "top_ai_pick": {
@@ -75879,9 +75970,11 @@
       ]
     },
     "TypeScript": {
-      "count": 717,
-      "total_stars": 7907870,
+      "count": 719,
+      "total_stars": 7908270,
       "repos": [
+        "haskaomni/koma-rig",
+        "Misakago/langcore-live2d-studio",
         "BilibiliSponsorBlock/plugin",
         "Wangdev0/ebti",
         "antfu/img-auto-parallax",
@@ -77096,9 +77189,10 @@
       ]
     },
     "Rust": {
-      "count": 410,
-      "total_stars": 4110061,
+      "count": 411,
+      "total_stars": 4110221,
       "repos": [
+        "marselnenaj/tachyon",
         "wrong-nebula/sculta",
         "sai2fast/zword",
         "EL4CTEO/rust-blender-mcp",
@@ -78268,9 +78362,10 @@
       ]
     },
     "C++": {
-      "count": 140,
-      "total_stars": 587696,
+      "count": 141,
+      "total_stars": 588712,
       "repos": [
+        "tiann/iDroid",
         "mxhm11cr/WSM",
         "MiniMax-AI/MFlashKV",
         "mxhm11cr/WSM",
@@ -79060,6 +79155,20 @@
         "alexafinode/claude-arbitrage-bot"
       ]
     },
+    "Jupyter Notebook": {
+      "count": 8,
+      "total_stars": 1311,
+      "repos": [
+        "facebookresearch/universal-brain",
+        "nickghq00x1/bubble-gum-simulator-infinity-script-x64",
+        "alexpetrovx1903z9/switch-firmware-19-keys-pack",
+        "sergey-techdev1998d6/fisch-script-macro-win11",
+        "sam-ivanov-io1995u2/cs2-skin-changer-win11",
+        "Ghentlesteve/dhis2-immunisation-audit",
+        "harinishri2204-cpu/Pollu-Sence",
+        "harinishrisaravanan/Polllu-Sence"
+      ]
+    },
     "Astro": {
       "count": 8,
       "total_stars": 6070,
@@ -79072,19 +79181,6 @@
         "bryllim/workout-guide",
         "bryllim/workout-guide",
         "bryllim/workout-guide"
-      ]
-    },
-    "Jupyter Notebook": {
-      "count": 7,
-      "total_stars": 1055,
-      "repos": [
-        "nickghq00x1/bubble-gum-simulator-infinity-script-x64",
-        "alexpetrovx1903z9/switch-firmware-19-keys-pack",
-        "sergey-techdev1998d6/fisch-script-macro-win11",
-        "sam-ivanov-io1995u2/cs2-skin-changer-win11",
-        "Ghentlesteve/dhis2-immunisation-audit",
-        "harinishri2204-cpu/Pollu-Sence",
-        "harinishrisaravanan/Polllu-Sence"
       ]
     },
     "TeX": {
@@ -79256,6 +79352,11 @@
     }
   },
   "date_stats": {
+    "2026-12-09": {
+      "count": 5,
+      "total_stars": 1832,
+      "ai_count": 0
+    },
     "2026-12-08": {
       "count": 28,
       "total_stars": 88433,
