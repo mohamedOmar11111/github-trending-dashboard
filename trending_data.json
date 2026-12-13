@@ -1,9 +1,572 @@
 {
-  "last_updated": "2026-12-12T21:09:07.676154",
-  "total_repos": 4426,
-  "total_dates": 151,
-  "total_unique_languages": 42,
+  "last_updated": "2026-12-13T20:29:00.485780",
+  "total_repos": 4455,
+  "total_dates": 152,
+  "total_unique_languages": 43,
   "repos": [
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 11381,
+      "language": "C++",
+      "created": "2026-12-09",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "description": "Open an app. You're in iOS.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "stars": 6170,
+      "language": "Python",
+      "created": "2026-12-10",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "stars": 4508,
+      "language": "Python",
+      "created": "2026-12-08",
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ],
+      "description": "Curated list of awesome Claude trading resources.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "stars": 3764,
+      "language": "Python",
+      "created": "2026-12-09",
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ],
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "stars": 3109,
+      "language": "Python",
+      "created": "2026-12-08",
+      "topics": [
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "kvm",
+        "linux",
+        "macos",
+        "qemu",
+        "swift",
+        "swiftui",
+        "vulkan",
+        "x86sim",
+        "xcode"
+      ],
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "stars": 3082,
+      "language": "Unknown",
+      "created": "2026-12-08",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 3077,
+      "language": "TypeScript",
+      "created": "2026-12-09",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ],
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 2765,
+      "language": "Rust",
+      "created": "2026-12-07",
+      "topics": [],
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "stars": 2712,
+      "language": "Python",
+      "created": "2026-12-10",
+      "topics": [
+        "awesome-list",
+        "free-llm-api"
+      ],
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": 1901,
+      "language": "Python",
+      "created": "2026-12-11",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "stars": 1734,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "topics": [],
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "shengshu-ai/Vidu-S3",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "stars": 1602,
+      "language": "Python",
+      "created": "2026-12-07",
+      "topics": [],
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "facebookresearch/universal-brain",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "stars": 1537,
+      "language": "Jupyter Notebook",
+      "created": "2026-12-09",
+      "topics": [],
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "stars": 1496,
+      "language": "Unknown",
+      "created": "2026-12-12",
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "stars": 1440,
+      "language": "Unknown",
+      "created": "2026-12-07",
+      "topics": [
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "lighting",
+        "llm",
+        "local-llm",
+        "materials",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "procedural-modeling",
+        "scene-generation",
+        "text-to-3d",
+        "windows"
+      ],
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "stars": 1228,
+      "language": "Unknown",
+      "created": "2026-12-09",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "coding-agents",
+        "developer-tools",
+        "factories-as-code",
+        "open-specification",
+        "software-factory"
+      ],
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "stars": 1202,
+      "language": "Rust",
+      "created": "2026-12-08",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "stars": 1172,
+      "language": "C++",
+      "created": "2026-12-11",
+      "topics": [],
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "stars": 1085,
+      "language": "Python",
+      "created": "2026-12-09",
+      "topics": [
+        "2-5d",
+        "agent-skills",
+        "ai-video",
+        "antigravity",
+        "ffmpeg",
+        "image-to-video",
+        "nano-banana",
+        "nano-banana-3",
+        "opencv",
+        "parallax",
+        "rgba"
+      ],
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "stars": 982,
+      "language": "Python",
+      "created": "2026-12-11",
+      "topics": [
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt",
+        "codex",
+        "learn-trading",
+        "llm",
+        "multi-agent",
+        "openai",
+        "paper-trading",
+        "python",
+        "quant-trading",
+        "quantitative-finance",
+        "trading-agents",
+        "trading-bot"
+      ],
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "date": "2026-12-13",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "FONSmartChain/fsc-signet",
+      "url": "https://github.com/FONSmartChain/fsc-signet",
+      "stars": 269,
+      "language": "Elixir",
+      "created": "2026-12-13",
+      "topics": [],
+      "description": "Lightweight Ethereum Key Manager & RPC Client in Elixir",
+      "date": "2026-12-13",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "stars": 172,
+      "language": "Python",
+      "created": "2026-12-13",
+      "topics": [
+        "agent-skill",
+        "cc0",
+        "gamedev",
+        "godot",
+        "indie-game",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "sprite-sheet",
+        "top-down"
+      ],
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "date": "2026-12-13",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "KJGX66F/FreeNexaNode",
+      "url": "https://github.com/KJGX66F/FreeNexaNode",
+      "stars": 166,
+      "language": "JavaScript",
+      "created": "2026-12-13",
+      "topics": [],
+      "description": "NexaCloud 免费容器 VLESS+WS 节点：Node 外壳 + 官方 Xray-core 内核",
+      "date": "2026-12-13",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "waterdolphinkiller/sao-100-floors",
+      "url": "https://github.com/waterdolphinkiller/sao-100-floors",
+      "stars": 151,
+      "language": "Python",
+      "created": "2026-12-13",
+      "topics": [
+        "ai-collaboration",
+        "aincrad",
+        "cc-by-sa",
+        "fan-project",
+        "game-design",
+        "japanese",
+        "open-source",
+        "sao",
+        "sword-art-online",
+        "threejs",
+        "webgl",
+        "worldbuilding"
+      ],
+      "description": "刀劍神域 100 層開源共創計畫 | SAO アインクラッド全100層オープンソース共創プロジェクト | Open-source Aincrad 100-floor world, 3D demos, bosses & lore",
+      "date": "2026-12-13",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "nerofrizzy/Whiskey",
+      "url": "https://github.com/nerofrizzy/Whiskey",
+      "stars": 110,
+      "language": "Unknown",
+      "created": "2026-12-13",
+      "topics": [],
+      "description": "Whiskey — a Windows D3D12 compatibility layer and desktop launcher for Xbox Series titles, with native 4K rendering, hardware ray tracing and signed updates for NVIDIA RTX PCs.",
+      "date": "2026-12-13",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 23127,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "date": "2026-12-13",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "stars": 16696,
+      "language": "HLSL",
+      "created": "2026-12-05",
+      "topics": [],
+      "description": "LarpCity main repository.",
+      "date": "2026-12-13",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "stars": 16513,
+      "language": "Rust",
+      "created": "2026-11-16",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rea",
+        "rewrite",
+        "rust",
+        "typescript"
+      ],
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "date": "2026-12-13",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "stars": 11301,
+      "language": "Python",
+      "created": "2026-11-17",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "date": "2026-12-13",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
@@ -75114,6 +75677,15 @@
     }
   ],
   "metadata": {
+    "2026-12-13": {
+      "ai_relevant_count": 15,
+      "top_ai_pick": {
+        "name": "51bodila/all-uncensored-ai",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "stars": 6170,
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+      }
+    },
     "2026-12-12": {
       "ai_relevant_count": 12,
       "top_ai_pick": {
@@ -76466,9 +77038,21 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1229,
-      "total_stars": 5679111,
+      "count": 1241,
+      "total_stars": 5716568,
       "repos": [
+        "51bodila/all-uncensored-ai",
+        "RitOnchain/awesome-claude-trading",
+        "51bodila/quant-trading-math",
+        "anshpay/simbox",
+        "RitOnchain/awesome-free-ai-apis",
+        "ACE-Music/ACE-Music-V1-Flash",
+        "shengshu-ai/Vidu-S3",
+        "maobao-ai/banana3-25d-parallax",
+        "51bodila/awesome-chatgpt-trading",
+        "cayden970207/nb3-pixel-character-craft",
+        "waterdolphinkiller/sao-100-floors",
+        "microsoft/FreeHand",
         "51bodila/all-uncensored-ai",
         "RitOnchain/awesome-claude-trading",
         "51bodila/quant-trading-math",
@@ -77701,9 +78285,11 @@
       ]
     },
     "TypeScript": {
-      "count": 726,
-      "total_stars": 7920110,
+      "count": 728,
+      "total_stars": 7924921,
       "repos": [
+        "Misakago/langcore-live2d-studio",
+        "anomalyco/tear",
         "Misakago/langcore-live2d-studio",
         "anomalyco/tear",
         "Misakago/langcore-live2d-studio",
@@ -78433,9 +79019,10 @@
       ]
     },
     "JavaScript": {
-      "count": 496,
-      "total_stars": 2113944,
+      "count": 497,
+      "total_stars": 2114110,
       "repos": [
+        "KJGX66F/FreeNexaNode",
         "HKUDS/Game-Anything",
         "Aditya1404Sal/wasmdroid",
         "HKUDS/Game-Anything",
@@ -78935,9 +79522,13 @@
       ]
     },
     "Rust": {
-      "count": 424,
-      "total_stars": 4227946,
+      "count": 428,
+      "total_stars": 4271553,
       "repos": [
+        "sai2fast/zword",
+        "erkamyaman/sleepytoken",
+        "wrong-nebula/sculta",
+        "erkamyaman/rust-anything",
         "sai2fast/zword",
         "QwinkleTee/fastsh",
         "erkamyaman/sleepytoken",
@@ -79365,9 +79956,14 @@
       ]
     },
     "Unknown": {
-      "count": 387,
-      "total_stars": 342831,
+      "count": 392,
+      "total_stars": 350187,
       "repos": [
+        "QwenLM/Qwen-SVG",
+        "anomalyco/blood",
+        "liebridunin1973/meshmuse",
+        "warpdotdev/open-factory-spec",
+        "nerofrizzy/Whiskey",
         "QwenLM/Qwen-SVG",
         "liebridunin1973/meshmuse",
         "anomalyco/blood",
@@ -80140,9 +80736,11 @@
       ]
     },
     "C++": {
-      "count": 146,
-      "total_stars": 616991,
+      "count": 148,
+      "total_stars": 629544,
       "repos": [
+        "tiann/iDroid",
+        "petergpt/cpp-3d-styles",
         "tiann/iDroid",
         "tiann/iDroid",
         "MiniMax-AI/MFlashKV",
@@ -80855,6 +81453,24 @@
         "nfzerox/VirtualMacOniPad"
       ]
     },
+    "Jupyter Notebook": {
+      "count": 12,
+      "total_stars": 6756,
+      "repos": [
+        "facebookresearch/universal-brain",
+        "facebookresearch/universal-brain",
+        "facebookresearch/universal-brain",
+        "facebookresearch/universal-brain",
+        "facebookresearch/universal-brain",
+        "nickghq00x1/bubble-gum-simulator-infinity-script-x64",
+        "alexpetrovx1903z9/switch-firmware-19-keys-pack",
+        "sergey-techdev1998d6/fisch-script-macro-win11",
+        "sam-ivanov-io1995u2/cs2-skin-changer-win11",
+        "Ghentlesteve/dhis2-immunisation-audit",
+        "harinishri2204-cpu/Pollu-Sence",
+        "harinishrisaravanan/Polllu-Sence"
+      ]
+    },
     "CSS": {
       "count": 12,
       "total_stars": 7836,
@@ -80889,23 +81505,6 @@
         "Faizpi/bank-sampah",
         "Faizpi/bank-sampah",
         "THARUNRAJ15/Student-Expense-Tracker"
-      ]
-    },
-    "Jupyter Notebook": {
-      "count": 11,
-      "total_stars": 5219,
-      "repos": [
-        "facebookresearch/universal-brain",
-        "facebookresearch/universal-brain",
-        "facebookresearch/universal-brain",
-        "facebookresearch/universal-brain",
-        "nickghq00x1/bubble-gum-simulator-infinity-script-x64",
-        "alexpetrovx1903z9/switch-firmware-19-keys-pack",
-        "sergey-techdev1998d6/fisch-script-macro-win11",
-        "sam-ivanov-io1995u2/cs2-skin-changer-win11",
-        "Ghentlesteve/dhis2-immunisation-audit",
-        "harinishri2204-cpu/Pollu-Sence",
-        "harinishrisaravanan/Polllu-Sence"
       ]
     },
     "Markdown": {
@@ -80958,9 +81557,10 @@
       ]
     },
     "HLSL": {
-      "count": 8,
-      "total_stars": 81049,
+      "count": 9,
+      "total_stars": 97745,
       "repos": [
+        "larpcity/larp",
         "skuza-oss/vodka",
         "larpcity/larp",
         "larpcity/larp",
@@ -81136,6 +81736,13 @@
         "diinki/linux-antiquity"
       ]
     },
+    "Elixir": {
+      "count": 1,
+      "total_stars": 269,
+      "repos": [
+        "FONSmartChain/fsc-signet"
+      ]
+    },
     "Pascal": {
       "count": 1,
       "total_stars": 29,
@@ -81145,6 +81752,11 @@
     }
   },
   "date_stats": {
+    "2026-12-13": {
+      "count": 29,
+      "total_stars": 124452,
+      "ai_count": 0
+    },
     "2026-12-12": {
       "count": 29,
       "total_stars": 129221,
