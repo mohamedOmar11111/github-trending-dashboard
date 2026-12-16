@@ -1,9 +1,557 @@
 {
-  "last_updated": "2026-12-14T23:41:19.213384",
-  "total_repos": 4483,
-  "total_dates": 153,
+  "last_updated": "2026-12-16T01:39:47.200037",
+  "total_repos": 4513,
+  "total_dates": 154,
   "total_unique_languages": 43,
   "repos": [
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 7129,
+      "language": "Python",
+      "created": "2026-12-15",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "swift",
+        "swiftui",
+        "voice-assistant"
+      ],
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "stars": 7010,
+      "language": "Python",
+      "created": "2026-12-10",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "stars": 2971,
+      "language": "Python",
+      "created": "2026-12-10",
+      "topics": [
+        "awesome-list",
+        "free-llm-api"
+      ],
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2717,
+      "language": "Python",
+      "created": "2026-12-11",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "stars": 2088,
+      "language": "Unknown",
+      "created": "2026-12-12",
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "stars": 1969,
+      "language": "C++",
+      "created": "2026-12-11",
+      "topics": [],
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "stars": 1898,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "topics": [],
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "stars": 1242,
+      "language": "Objective-C",
+      "created": "2026-12-11",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "stars": 1121,
+      "language": "Python",
+      "created": "2026-12-11",
+      "topics": [
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt",
+        "codex",
+        "learn-trading",
+        "llm",
+        "multi-agent",
+        "openai",
+        "paper-trading",
+        "python",
+        "quant-trading",
+        "quantitative-finance",
+        "trading-agents",
+        "trading-bot"
+      ],
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "huami1314/Facet",
+      "url": "https://github.com/huami1314/Facet",
+      "stars": 999,
+      "language": "Swift",
+      "created": "2026-12-12",
+      "topics": [],
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "stars": 984,
+      "language": "Kotlin",
+      "created": "2026-12-11",
+      "topics": [
+        "android",
+        "claude",
+        "jetpack-compose",
+        "kotlin",
+        "libxposed",
+        "lsposed",
+        "miuix",
+        "privacy",
+        "region-spoofing",
+        "xposed"
+      ],
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "stars": 941,
+      "language": "Python",
+      "created": "2026-12-12",
+      "topics": [],
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "stars": 903,
+      "language": "JavaScript",
+      "created": "2026-12-14",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "stars": 889,
+      "language": "TypeScript",
+      "created": "2026-12-10",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "stars": 834,
+      "language": "Python",
+      "created": "2026-12-13",
+      "topics": [
+        "agent-skill",
+        "cc0",
+        "gamedev",
+        "godot",
+        "indie-game",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "sprite-sheet",
+        "top-down"
+      ],
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "seek0999v2/Polaris",
+      "url": "https://github.com/seek0999v2/Polaris",
+      "stars": 821,
+      "language": "JavaScript",
+      "created": "2026-12-10",
+      "topics": [
+        "cue4parse",
+        "datamining",
+        "electron",
+        "fortnite",
+        "fortnite-api",
+        "fortnite-companion",
+        "fortnite-item-shop",
+        "fortnite-map",
+        "fortnite-sprites",
+        "item-shop",
+        "windows",
+        "windows-app"
+      ],
+      "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars": 805,
+      "language": "Python",
+      "created": "2026-12-12",
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "geminidock",
+        "macos",
+        "mcp",
+        "subagent",
+        "swift"
+      ],
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "stars": 772,
+      "language": "Python",
+      "created": "2026-12-10",
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering",
+        "spec-driven-development",
+        "textbook"
+      ],
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "SamG-Coder/ProcThreeTree",
+      "url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "stars": 754,
+      "language": "JavaScript",
+      "created": "2026-12-11",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "stars": 725,
+      "language": "JavaScript",
+      "created": "2026-12-12",
+      "topics": [],
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "date": "2026-12-16",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "FuelGunsmithReveal/Lossless-Scaling",
+      "url": "https://github.com/FuelGunsmithReveal/Lossless-Scaling",
+      "stars": 79,
+      "language": "HTML",
+      "created": "2026-12-16",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-patched"
+      ],
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "date": "2026-12-16",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "jimmytherat33/skribbl-autodraw-image",
+      "url": "https://github.com/jimmytherat33/skribbl-autodraw-image",
+      "stars": 12,
+      "language": "Unknown",
+      "created": "2026-12-16",
+      "topics": [
+        "agent-huang",
+        "auto-draw",
+        "browser-extension",
+        "canvas",
+        "drawing",
+        "image",
+        "javascript",
+        "skribbl",
+        "skribbl-io",
+        "userscript"
+      ],
+      "description": "Auto-draw any image on skribbl.io - a userscript powered by agent-huang",
+      "date": "2026-12-16",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "DASC-UFF/PortalDASC",
+      "url": "https://github.com/DASC-UFF/PortalDASC",
+      "stars": 7,
+      "language": "Unknown",
+      "created": "2026-12-16",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-16",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Leanmcp/papersolver",
+      "url": "https://github.com/Leanmcp/papersolver",
+      "stars": 2,
+      "language": "Python",
+      "created": "2026-12-16",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-16",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "bzyy27877-ctrl/dsh-go-ios-idcompat",
+      "url": "https://github.com/bzyy27877-ctrl/dsh-go-ios-idcompat",
+      "stars": 2,
+      "language": "Shell",
+      "created": "2026-12-16",
+      "topics": [],
+      "description": "DSH Go 2.0.0 Apple ID 自签兼容 IPA（去扩展/去 App Group，个人自用改动）",
+      "date": "2026-12-16",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 28383,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "date": "2026-12-16",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 14012,
+      "language": "C++",
+      "created": "2026-12-09",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "description": "Open an app. You're in iOS.",
+      "date": "2026-12-16",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "stars": 12297,
+      "language": "Python",
+      "created": "2026-11-17",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "date": "2026-12-16",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "stars": 11493,
+      "language": "HLSL",
+      "created": "2026-12-06",
+      "topics": [],
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "date": "2026-12-16",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "stars": 10870,
+      "language": "Rust",
+      "created": "2026-11-25",
+      "topics": [],
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "date": "2026-12-16",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
@@ -76206,6 +76754,15 @@
     }
   ],
   "metadata": {
+    "2026-12-16": {
+      "ai_relevant_count": 15,
+      "top_ai_pick": {
+        "name": "walidboulanouar/freefall",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "stars": 7129,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+      }
+    },
     "2026-12-14": {
       "ai_relevant_count": 14,
       "top_ai_pick": {
@@ -77576,9 +78133,20 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1252,
-      "total_stars": 5755534,
+      "count": 1263,
+      "total_stars": 5792133,
       "repos": [
+        "walidboulanouar/freefall",
+        "51bodila/all-uncensored-ai",
+        "RitOnchain/awesome-free-ai-apis",
+        "ACE-Music/ACE-Music-V1-Flash",
+        "51bodila/awesome-chatgpt-trading",
+        "zhenbai123/GPT-code-video-skills",
+        "cayden970207/nb3-pixel-character-craft",
+        "hejingzhouai/geminidock",
+        "O2eg/prompt-and-agent-engineering",
+        "Leanmcp/papersolver",
+        "microsoft/FreeHand",
         "51bodila/all-uncensored-ai",
         "RitOnchain/awesome-claude-trading",
         "51bodila/quant-trading-math",
@@ -78834,9 +79402,11 @@
       ]
     },
     "TypeScript": {
-      "count": 732,
-      "total_stars": 7931536,
+      "count": 734,
+      "total_stars": 7934323,
       "repos": [
+        "anomalyco/tear",
+        "future-agi/omega",
         "Misakago/langcore-live2d-studio",
         "anomalyco/tear",
         "philschmidd/veyra-wallet",
@@ -79572,9 +80142,13 @@
       ]
     },
     "JavaScript": {
-      "count": 497,
-      "total_stars": 2114110,
+      "count": 501,
+      "total_stars": 2117313,
       "repos": [
+        "saadkamal/opensky",
+        "seek0999v2/Polaris",
+        "SamG-Coder/ProcThreeTree",
+        "lovisdotio/cloud-lab",
         "KJGX66F/FreeNexaNode",
         "HKUDS/Game-Anything",
         "Aditya1404Sal/wasmdroid",
@@ -80075,9 +80649,11 @@
       ]
     },
     "Rust": {
-      "count": 431,
-      "total_stars": 4315993,
+      "count": 433,
+      "total_stars": 4355246,
       "repos": [
+        "wrong-nebula/sculta",
+        "rokartur/rscode",
         "erkamyaman/sleepytoken",
         "wrong-nebula/sculta",
         "erkamyaman/rust-anything",
@@ -80512,9 +81088,12 @@
       ]
     },
     "Unknown": {
-      "count": 396,
-      "total_stars": 356814,
+      "count": 399,
+      "total_stars": 358921,
       "repos": [
+        "anomalyco/blood",
+        "jimmytherat33/skribbl-autodraw-image",
+        "DASC-UFF/PortalDASC",
         "QwenLM/Qwen-SVG",
         "anomalyco/blood",
         "warpdotdev/open-factory-spec",
@@ -80914,9 +81493,10 @@
       ]
     },
     "HTML": {
-      "count": 213,
-      "total_stars": 605706,
+      "count": 214,
+      "total_stars": 605785,
       "repos": [
+        "FuelGunsmithReveal/Lossless-Scaling",
         "MeshInfiltratorGuide/Lossless-Scaling-2026",
         "paipiange/uncensored-nsfw-ai-zh",
         "paipiange/uncensored-nsfw-ai-zh",
@@ -81133,9 +81713,10 @@
       ]
     },
     "Swift": {
-      "count": 157,
-      "total_stars": 363768,
+      "count": 158,
+      "total_stars": 364767,
       "repos": [
+        "huami1314/Facet",
         "atomsprout/vphone-windows",
         "huami1314/Facet",
         "atomsprout/vphone-windows",
@@ -81296,9 +81877,11 @@
       ]
     },
     "C++": {
-      "count": 151,
-      "total_stars": 644356,
+      "count": 153,
+      "total_stars": 660337,
       "repos": [
+        "petergpt/cpp-3d-styles",
+        "tiann/iDroid",
         "tiann/iDroid",
         "petergpt/cpp-3d-styles",
         "ardov/lumos-ar",
@@ -81720,9 +82303,10 @@
       ]
     },
     "Shell": {
-      "count": 54,
-      "total_stars": 39526,
+      "count": 55,
+      "total_stars": 39528,
       "repos": [
+        "bzyy27877-ctrl/dsh-go-ios-idcompat",
         "scottsturrock/mate-wayland-desktop",
         "IainKay/ram-altman",
         "IainKay/ram-altman",
@@ -81780,9 +82364,10 @@
       ]
     },
     "Kotlin": {
-      "count": 43,
-      "total_stars": 108089,
+      "count": 44,
+      "total_stars": 109073,
       "repos": [
+        "ShintoKosei/Opusetta",
         "ShintoKosei/Opusetta",
         "umbradev315/ffmpeg-video-audio-converter",
         "ybblab/Jiumi",
@@ -81998,6 +82583,26 @@
         "tybhy/tybhy-workflow"
       ]
     },
+    "Objective-C": {
+      "count": 14,
+      "total_stars": 7147,
+      "repos": [
+        "lostfnm/hotd0g",
+        "huami1314/WCLab",
+        "pookjw/Clocky",
+        "kolbicz/WQFiles",
+        "kolbicz/WQFiles",
+        "forcequitOS/worse_query",
+        "kolbicz/WQFiles",
+        "forcequitOS/worse_query",
+        "mszhangopopop/SFSymbolReplacer",
+        "sonicloudco/recorder",
+        "0xjohnnydev/FilzaSlop",
+        "nfzerox/VirtualMacOniPad",
+        "nfzerox/VirtualMacOniPad",
+        "nfzerox/VirtualMacOniPad"
+      ]
+    },
     "Jupyter Notebook": {
       "count": 13,
       "total_stars": 8385,
@@ -82015,25 +82620,6 @@
         "Ghentlesteve/dhis2-immunisation-audit",
         "harinishri2204-cpu/Pollu-Sence",
         "harinishrisaravanan/Polllu-Sence"
-      ]
-    },
-    "Objective-C": {
-      "count": 13,
-      "total_stars": 5905,
-      "repos": [
-        "huami1314/WCLab",
-        "pookjw/Clocky",
-        "kolbicz/WQFiles",
-        "kolbicz/WQFiles",
-        "forcequitOS/worse_query",
-        "kolbicz/WQFiles",
-        "forcequitOS/worse_query",
-        "mszhangopopop/SFSymbolReplacer",
-        "sonicloudco/recorder",
-        "0xjohnnydev/FilzaSlop",
-        "nfzerox/VirtualMacOniPad",
-        "nfzerox/VirtualMacOniPad",
-        "nfzerox/VirtualMacOniPad"
       ]
     },
     "CSS": {
@@ -82072,6 +82658,23 @@
         "THARUNRAJ15/Student-Expense-Tracker"
       ]
     },
+    "HLSL": {
+      "count": 11,
+      "total_stars": 126219,
+      "repos": [
+        "skuza-oss/vodka",
+        "larpcity/larp",
+        "larpcity/larp",
+        "skuza-oss/vodka",
+        "larpcity/larp",
+        "larpcity/larp",
+        "skuza-oss/vodka",
+        "larpcity/larp",
+        "larpcity/larp",
+        "larpcity/larp",
+        "gamingwithhomie/larp"
+      ]
+    },
     "Markdown": {
       "count": 11,
       "total_stars": 7938,
@@ -82087,22 +82690,6 @@
         "cbrock84/headcount",
         "cbrock84/headcount",
         "cbrock84/headcount"
-      ]
-    },
-    "HLSL": {
-      "count": 10,
-      "total_stars": 114726,
-      "repos": [
-        "larpcity/larp",
-        "larpcity/larp",
-        "skuza-oss/vodka",
-        "larpcity/larp",
-        "larpcity/larp",
-        "skuza-oss/vodka",
-        "larpcity/larp",
-        "larpcity/larp",
-        "larpcity/larp",
-        "gamingwithhomie/larp"
       ]
     },
     "Lua": {
@@ -82318,6 +82905,11 @@
     }
   },
   "date_stats": {
+    "2026-12-16": {
+      "count": 30,
+      "total_stars": 114729,
+      "ai_count": 0
+    },
     "2026-12-14": {
       "count": 28,
       "total_stars": 130969,
