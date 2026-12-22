@@ -1,9 +1,547 @@
 {
-  "last_updated": "2026-12-21T13:39:54.308814",
-  "total_repos": 4654,
-  "total_dates": 159,
+  "last_updated": "2026-12-22T13:03:06.115877",
+  "total_repos": 4682,
+  "total_dates": 160,
   "total_unique_languages": 43,
   "repos": [
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "stars": 30905,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "stars": 21201,
+      "language": "Unknown",
+      "created": "2026-12-19",
+      "topics": [],
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "stars": 10260,
+      "language": "C",
+      "created": "2026-12-17",
+      "topics": [],
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "stars": 3173,
+      "language": "C++",
+      "created": "2026-12-16",
+      "topics": [],
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "stars": 2943,
+      "language": "Python",
+      "created": "2026-12-18",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "description": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "stars": 2583,
+      "language": "JavaScript",
+      "created": "2026-12-16",
+      "topics": [],
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "stars": 2360,
+      "language": "Python",
+      "created": "2026-12-16",
+      "topics": [],
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "stars": 2229,
+      "language": "Python",
+      "created": "2026-12-17",
+      "topics": [
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-girl",
+        "ai-waifu",
+        "aigirl",
+        "anime-downloader",
+        "anime-streaming",
+        "anime-tv",
+        "chatbots",
+        "desnude-ia",
+        "free-video-generator",
+        "gogoanime",
+        "hanime-api",
+        "manga",
+        "mangareader",
+        "qwen-uncensored",
+        "rule34",
+        "rule34xxx",
+        "uncensored-ai-chat",
+        "xxx"
+      ],
+      "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "stars": 2023,
+      "language": "Python",
+      "created": "2026-12-19",
+      "topics": [],
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "stars": 1922,
+      "language": "Python",
+      "created": "2026-12-16",
+      "topics": [
+        "3d-reconstruction",
+        "agent-skills",
+        "blender",
+        "camera-tracking",
+        "claude-code",
+        "python"
+      ],
+      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "stars": 1708,
+      "language": "TypeScript",
+      "created": "2026-12-19",
+      "topics": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "mcp-server",
+        "multimodal",
+        "pretraining"
+      ],
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "stars": 1528,
+      "language": "PowerShell",
+      "created": "2026-12-17",
+      "topics": [],
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "stars": 1448,
+      "language": "Unknown",
+      "created": "2026-12-18",
+      "topics": [
+        "adult-api",
+        "ai-image-generator-free",
+        "chatbot",
+        "chatbot-development",
+        "chatbots",
+        "nudity",
+        "uncensored-ai-image-video-generator"
+      ],
+      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "stars": 1357,
+      "language": "Swift",
+      "created": "2026-12-16",
+      "topics": [
+        "appkit",
+        "apple-intelligence",
+        "apple-maps",
+        "apple-news",
+        "apple-silicon",
+        "cat-app",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "gemini",
+        "icloud-private-relay",
+        "liquid-glass",
+        "llm",
+        "macos",
+        "macos-app",
+        "macos-utility",
+        "qwen",
+        "siri",
+        "swift",
+        "unlock"
+      ],
+      "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "stars": 1334,
+      "language": "Go",
+      "created": "2026-12-17",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "stars": 1329,
+      "language": "Swift",
+      "created": "2026-12-21",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "stars": 1314,
+      "language": "HTML",
+      "created": "2026-12-19",
+      "topics": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
+      ],
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "stars": 1300,
+      "language": "Python",
+      "created": "2026-12-17",
+      "topics": [
+        "9anime",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-generator-tools",
+        "ai-girlfriend",
+        "animepahe-anime",
+        "chub",
+        "crunchyroll-api",
+        "doujinshi",
+        "exhentai",
+        "image-to-video-ai",
+        "janitor-ai",
+        "manga-downloader",
+        "manga-reader",
+        "nudity",
+        "redgifs-scraper",
+        "rule34",
+        "undres",
+        "unrestricted-ai-video-generator"
+      ],
+      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "arkanapatrick/AI-Waifu-Generator",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "stars": 1295,
+      "language": "Python",
+      "created": "2026-12-17",
+      "topics": [
+        "adult-api",
+        "ai-animation-generator",
+        "ai-companion",
+        "ai-image-generator-free",
+        "anime-api",
+        "anime-downloader",
+        "anime-streaming",
+        "anime-website",
+        "chatbot",
+        "desnude-ia",
+        "doujin",
+        "grok-companion",
+        "hentai2read",
+        "manga-reader",
+        "manhwa18",
+        "pururin",
+        "sextoys",
+        "toonily",
+        "twist-moe",
+        "uncensored-model"
+      ],
+      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "xzx34/PaperDraw",
+      "url": "https://github.com/xzx34/PaperDraw",
+      "stars": 1083,
+      "language": "Python",
+      "created": "2026-12-16",
+      "topics": [],
+      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+      "date": "2026-12-22",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "mjie159357-svg/FormFoundry",
+      "url": "https://github.com/mjie159357-svg/FormFoundry",
+      "stars": 102,
+      "language": "Python",
+      "created": "2026-12-22",
+      "topics": [
+        "3d",
+        "blender",
+        "cad",
+        "parametric-design",
+        "product-design",
+        "python",
+        "threejs",
+        "webgl"
+      ],
+      "description": "FormFoundry 形造台：把一句产品需求变成 12 套可编辑、可导出的三维方案，本地运行的三维设计提案工作台。",
+      "date": "2026-12-22",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Hogwart-Legacy-Hck/.github",
+      "url": "https://github.com/Hogwart-Legacy-Hck/.github",
+      "stars": 92,
+      "language": "Unknown",
+      "created": "2026-12-22",
+      "topics": [
+        "hogwarts-hack",
+        "hogwarts-hack-2026",
+        "hogwarts-legacy",
+        "hogwarts-legacy-download",
+        "hogwarts-legacy-empress",
+        "hogwarts-legacy-hack",
+        "hogwarts-legacy-mod-menu-x64",
+        "hogwarts-legacy-mods"
+      ],
+      "description": "Hogwarts Legacy is an open-world action RPG set in the Wizarding World, allowing players to explore Hogwarts, learn powerful spells, and uncover ancient magical secrets.",
+      "date": "2026-12-22",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "zhaoboy9692/txsp-media-relay",
+      "url": "https://github.com/zhaoboy9692/txsp-media-relay",
+      "stars": 87,
+      "language": "Go",
+      "created": "2026-12-22",
+      "topics": [],
+      "description": "Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)",
+      "date": "2026-12-22",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "YILING0013/character-rig-craft",
+      "url": "https://github.com/YILING0013/character-rig-craft",
+      "stars": 62,
+      "language": "Python",
+      "created": "2026-12-22",
+      "topics": [],
+      "description": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
+      "date": "2026-12-22",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "quan-viet/agent-cli",
+      "url": "https://github.com/quan-viet/agent-cli",
+      "stars": 52,
+      "language": "Java",
+      "created": "2026-12-22",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-22",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 39502,
+      "language": "Python",
+      "created": "2026-12-15",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "date": "2026-12-22",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 35738,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "date": "2026-12-22",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 18532,
+      "language": "C++",
+      "created": "2026-12-09",
+      "topics": [
+        "android",
+        "homeview",
+        "ios",
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
+      ],
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "date": "2026-12-22",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
@@ -79531,6 +80069,15 @@
     }
   ],
   "metadata": {
+    "2026-12-22": {
+      "ai_relevant_count": 15,
+      "top_ai_pick": {
+        "name": "the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc",
+        "stars": 21201,
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+      }
+    },
     "2026-12-21": {
       "ai_relevant_count": 16,
       "top_ai_pick": {
@@ -80955,9 +81502,20 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1303,
-      "total_stars": 5989360,
+      "count": 1314,
+      "total_stars": 6044181,
       "repos": [
+        "Bndrwe/bob",
+        "emberian/swarmholler",
+        "julianpatrick73/Anime-AI-Image-Video-Generator",
+        "khanhduytran0/3uFPSync",
+        "TiElixir/blender-anything",
+        "erlansandi76/AI-Futa-Manhwa-Generator",
+        "arkanapatrick/AI-Waifu-Generator",
+        "xzx34/PaperDraw",
+        "mjie159357-svg/FormFoundry",
+        "YILING0013/character-rig-craft",
+        "walidboulanouar/freefall",
         "walidboulanouar/freefall",
         "Bndrwe/bob",
         "emberian/swarmholler",
@@ -82264,9 +82822,10 @@
       ]
     },
     "TypeScript": {
-      "count": 739,
-      "total_stars": 7941148,
+      "count": 740,
+      "total_stars": 7942856,
       "repos": [
+        "Sudhendra/pretrain-index",
         "Sudhendra/pretrain-index",
         "nexu-io/opentv",
         "nexu-io/opentv",
@@ -83009,9 +83568,10 @@
       ]
     },
     "JavaScript": {
-      "count": 524,
-      "total_stars": 2170112,
+      "count": 525,
+      "total_stars": 2172695,
       "repos": [
+        "SirilLM/siri-llm",
         "azakhary/humanoit",
         "SirilLM/siri-llm",
         "falconer1340/vector-search-rag-kit",
@@ -83539,9 +84099,11 @@
       ]
     },
     "Rust": {
-      "count": 451,
-      "total_stars": 4627982,
+      "count": 453,
+      "total_stars": 4694625,
       "repos": [
+        "anthropics/rattle",
+        "wrong-nebula/sculta",
         "anthropics/rattle",
         "lymvista/DeskDive",
         "wrong-nebula/sculta",
@@ -83996,9 +84558,12 @@
       ]
     },
     "Unknown": {
-      "count": 416,
-      "total_stars": 400286,
+      "count": 419,
+      "total_stars": 423027,
       "repos": [
+        "the-shop/mitnc",
+        "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "Hogwart-Legacy-Hck/.github",
         "the-shop/mitnc",
         "kesnsandi/Uncensored-AI-Image-Video-Generator",
         "jasersandi/AI-Girlfriend-Photo-Video-Generator",
@@ -84418,9 +84983,10 @@
       ]
     },
     "HTML": {
-      "count": 217,
-      "total_stars": 607779,
+      "count": 218,
+      "total_stars": 609093,
       "repos": [
+        "RitOnchain/opentick",
         "MURAD135/AgeBloom",
         "ycwdjb599-hub/ThreadFit",
         "MURAD135/AgeBloom",
@@ -84641,9 +85207,11 @@
       ]
     },
     "Swift": {
-      "count": 163,
-      "total_stars": 370262,
+      "count": 165,
+      "total_stars": 372948,
       "repos": [
+        "yushu-ing/MacOverseas",
+        "21ar/open-ui",
         "yushu-ing/MacOverseas",
         "yushu-ing/MacOverseas",
         "huami1314/Facet",
@@ -84810,9 +85378,11 @@
       ]
     },
     "C++": {
-      "count": 162,
-      "total_stars": 747953,
+      "count": 164,
+      "total_stars": 769658,
       "repos": [
+        "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "tiann/iDroid",
         "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
         "tiann/iDroid",
         "mihawk-99/PS5_Mariachii",
@@ -84978,9 +85548,10 @@
       ]
     },
     "C": {
-      "count": 141,
-      "total_stars": 572974,
+      "count": 142,
+      "total_stars": 583234,
       "repos": [
+        "jonathanmuller/NoModem",
         "jonathanmuller/NoModem",
         "jonathanmuller/NoModem",
         "ESP-DECT/esp-dect",
@@ -85125,9 +85696,11 @@
       ]
     },
     "Go": {
-      "count": 123,
-      "total_stars": 177265,
+      "count": 125,
+      "total_stars": 178686,
       "repos": [
+        "web-casa/divemakeup",
+        "zhaoboy9692/txsp-media-relay",
         "web-casa/divemakeup",
         "web-casa/divemakeup",
         "web-casa/divemakeup",
@@ -85456,9 +86029,10 @@
       ]
     },
     "Java": {
-      "count": 23,
-      "total_stars": 130143,
+      "count": 24,
+      "total_stars": 130195,
       "repos": [
+        "quan-viet/agent-cli",
         "huizhi-ai/AI-IAM",
         "simbasjungles/free-my-tv",
         "Gathin23/cleanyourtv",
@@ -85514,9 +86088,10 @@
       ]
     },
     "PowerShell": {
-      "count": 20,
-      "total_stars": 35379,
+      "count": 21,
+      "total_stars": 36907,
       "repos": [
+        "51bodila/101-percent-of-astra-6.3",
         "51bodila/101-percent-of-astra-6.3",
         "51bodila/101-percent-of-astra-6.3",
         "51bodila/101-percent-of-astra-6.3",
@@ -85868,6 +86443,11 @@
     }
   },
   "date_stats": {
+    "2026-12-22": {
+      "count": 28,
+      "total_stars": 187462,
+      "ai_count": 0
+    },
     "2026-12-21": {
       "count": 27,
       "total_stars": 183682,
