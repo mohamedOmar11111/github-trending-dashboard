@@ -1,9 +1,543 @@
 {
-  "last_updated": "2026-12-27T12:13:25.048346",
-  "total_repos": 4798,
-  "total_dates": 164,
+  "last_updated": "2026-12-28T14:57:11.122248",
+  "total_repos": 4828,
+  "total_dates": 165,
   "total_unique_languages": 43,
   "repos": [
+    {
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "stars": 10140,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "topics": [],
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": 7567,
+      "language": "Go",
+      "created": "2026-12-24",
+      "topics": [],
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "stars": 5351,
+      "language": "C",
+      "created": "2026-12-25",
+      "topics": [],
+      "description": "A code-first film studio written in Blood",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "stars": 3940,
+      "language": "JavaScript",
+      "created": "2026-12-25",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "stars": 3286,
+      "language": "Unknown",
+      "created": "2026-12-24",
+      "topics": [
+        "ai-image-generator-free",
+        "ai-image-generator-online",
+        "ai-image-generator-pc",
+        "uncensored-ai-image-video-generator",
+        "wan-nsfw"
+      ],
+      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 2613,
+      "language": "Unknown",
+      "created": "2026-12-26",
+      "topics": [
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free",
+        "image-to-video-ai",
+        "uncensored-ai-chat",
+        "uncensored-ai-image-video-generator",
+        "unrestricted-ai",
+        "unrestricted-ai-image-generator",
+        "unrestricted-ai-video-generator"
+      ],
+      "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "stars": 2183,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "topics": [],
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "stars": 1958,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "topics": [
+        "accessibility",
+        "canada",
+        "city-guide",
+        "classifieds",
+        "english-language",
+        "local-news",
+        "newcomers",
+        "offline-first",
+        "progressive-web-app",
+        "public-transit",
+        "russian-language",
+        "toronto",
+        "weather"
+      ],
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "stars": 1855,
+      "language": "C++",
+      "created": "2026-12-25",
+      "topics": [],
+      "description": "FTLC is a C and C++ compiler",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+      "stars": 1646,
+      "language": "HTML",
+      "created": "2026-12-26",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 1589,
+      "language": "C++",
+      "created": "2026-12-26",
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11",
+        "windows-on-arm",
+        "x64",
+        "x86"
+      ],
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "cihataykas/talktofit-3d-exercises",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "stars": 1435,
+      "language": "Python",
+      "created": "2026-12-23",
+      "topics": [],
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "stars": 1424,
+      "language": "Swift",
+      "created": "2026-12-25",
+      "topics": [
+        "cat",
+        "cursor",
+        "macos",
+        "menubar-app",
+        "swift"
+      ],
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1251,
+      "language": "Python",
+      "created": "2026-12-24",
+      "topics": [
+        "claude-code",
+        "claude-skills",
+        "paywall",
+        "pricing",
+        "subscriptions"
+      ],
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "stars": 1247,
+      "language": "Python",
+      "created": "2026-12-22",
+      "topics": [
+        "ai-pentest",
+        "ai-security",
+        "cli",
+        "owasp",
+        "penetration-testing",
+        "python",
+        "security-audit",
+        "security-tools",
+        "vulnerability-scanner",
+        "web-security"
+      ],
+      "description": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+      "stars": 1109,
+      "language": "Python",
+      "created": "2026-12-25",
+      "topics": [],
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "imetn/homelab-os",
+      "url": "https://github.com/imetn/homelab-os",
+      "stars": 1102,
+      "language": "Go",
+      "created": "2026-12-23",
+      "topics": [
+        "homelab",
+        "mihomo",
+        "openwrt",
+        "router",
+        "self-hosted"
+      ],
+      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Revealer-team/Terminus",
+      "url": "https://github.com/Revealer-team/Terminus",
+      "stars": 1046,
+      "language": "Objective-C",
+      "created": "2026-12-25",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "erfanzar/inferrax",
+      "url": "https://github.com/erfanzar/inferrax",
+      "stars": 1021,
+      "language": "Rust",
+      "created": "2026-12-22",
+      "topics": [
+        "anthropic-api",
+        "apple-silicon",
+        "inference",
+        "llm",
+        "metal",
+        "mlx",
+        "moe",
+        "openai-api",
+        "rust",
+        "safetensors",
+        "speculative-decoding"
+      ],
+      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "geliatikah/robrun",
+      "url": "https://github.com/geliatikah/robrun",
+      "stars": 990,
+      "language": "CSS",
+      "created": "2026-12-23",
+      "topics": [
+        "rob-run-cheat-overlay"
+      ],
+      "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+      "date": "2026-12-28",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "AlbionDevTeam/albion-security-disclosure",
+      "url": "https://github.com/AlbionDevTeam/albion-security-disclosure",
+      "stars": 338,
+      "language": "Unknown",
+      "created": "2026-12-28",
+      "topics": [],
+      "description": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
+      "date": "2026-12-28",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "stars": 189,
+      "language": "C",
+      "created": "2026-12-28",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "date": "2026-12-28",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Grindthestack/Roblox-Performance-Booster",
+      "url": "https://github.com/Grindthestack/Roblox-Performance-Booster",
+      "stars": 110,
+      "language": "Unknown",
+      "created": "2026-12-28",
+      "topics": [],
+      "description": "A lightweight, zero-injection Windows utility engineered to maximize frame rates, streamline FastFlags configuration, eliminate micro-stutters, and manage multi-instance Roblox sessions.",
+      "date": "2026-12-28",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "stars": 98,
+      "language": "Kotlin",
+      "created": "2026-12-28",
+      "topics": [],
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "date": "2026-12-28",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "finalcaptainstar/electron-executor-free",
+      "url": "https://github.com/finalcaptainstar/electron-executor-free",
+      "stars": 84,
+      "language": "Unknown",
+      "created": "2026-12-28",
+      "topics": [
+        "electron-executor-free",
+        "electron-executor-free-2026",
+        "electron-executor-free-install",
+        "electron-executor-free-latest",
+        "electron-executor-free-pc",
+        "electron-executor-free-setup",
+        "electron-executor-free-windows",
+        "executor-pack",
+        "install-electron-executor-free",
+        "keyless",
+        "keyless-2026",
+        "lua",
+        "luau",
+        "luau-executor",
+        "roblox",
+        "roblox-executor",
+        "roblox-exploit",
+        "roblox-script-hub-2026",
+        "roblox-scripts",
+        "script-executor"
+      ],
+      "description": "Electron Executor Free 2026 — Electron Executor Free is a keyless Luau executor for Roblox on Windows with fast attach, a built-in trainer and a script-friendly interface. Page updated 28 December 2026.",
+      "date": "2026-12-28",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 46016,
+      "language": "Python",
+      "created": "2026-12-15",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "date": "2026-12-28",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 40991,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "date": "2026-12-28",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "stars": 34019,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-28",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "stars": 25762,
+      "language": "Unknown",
+      "created": "2026-12-19",
+      "topics": [],
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+      "date": "2026-12-28",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 22501,
+      "language": "C++",
+      "created": "2026-12-09",
+      "topics": [
+        "android",
+        "homeview",
+        "ios",
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
+      ],
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "date": "2026-12-28",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
@@ -82203,6 +82737,15 @@
     }
   ],
   "metadata": {
+    "2026-12-28": {
+      "ai_relevant_count": 8,
+      "top_ai_pick": {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "stars": 7567,
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+      }
+    },
     "2026-12-27": {
       "ai_relevant_count": 8,
       "top_ai_pick": {
@@ -83672,9 +84215,14 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1354,
-      "total_stars": 6274952,
+      "count": 1359,
+      "total_stars": 6326010,
       "repos": [
+        "cihataykas/talktofit-3d-exercises",
+        "adaptyteam/paywall-expert",
+        "khang99kl/ai-pentest",
+        "Symbolia-Assurance/hybrid-cls-v2",
+        "walidboulanouar/freefall",
         "21ar/open-ui",
         "vunokfertoas/codex-jailbreak",
         "pingdotgg/t3os",
@@ -85781,9 +86329,12 @@
       ]
     },
     "JavaScript": {
-      "count": 530,
-      "total_stars": 2178575,
+      "count": 533,
+      "total_stars": 2186656,
       "repos": [
+        "context-dot-dev/blood-browser",
+        "LiteLoaderCC/LiteloaderCC",
+        "canaone-ca/canada-one",
         "context-dot-dev/blood-browser",
         "taehnkim/webxtract",
         "context-dot-dev/blood-browser",
@@ -86317,9 +86868,13 @@
       ]
     },
     "Rust": {
-      "count": 469,
-      "total_stars": 4996817,
+      "count": 473,
+      "total_stars": 5082988,
       "repos": [
+        "fursonek/smooth",
+        "erfanzar/inferrax",
+        "wrong-nebula/sculta",
+        "anthropics/rattle",
         "fursonek/smooth",
         "wrong-nebula/sculta",
         "anthropics/rattle",
@@ -86792,9 +87347,15 @@
       ]
     },
     "Unknown": {
-      "count": 440,
-      "total_stars": 532910,
+      "count": 446,
+      "total_stars": 565103,
       "repos": [
+        "arezoumarita2-spec/ai-image-video-generators-no-filter",
+        "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "AlbionDevTeam/albion-security-disclosure",
+        "Grindthestack/Roblox-Performance-Booster",
+        "finalcaptainstar/electron-executor-free",
+        "the-shop/mitnc",
         "arezoumarita2-spec/ai-image-video-generators-no-filter",
         "User-fpj/-NSFW-AI-Image-Video-Generator",
         "SawellApp/Daily-H1B-Sponsorship-Positions-2027",
@@ -87238,9 +87799,10 @@
       ]
     },
     "HTML": {
-      "count": 223,
-      "total_stars": 614873,
+      "count": 224,
+      "total_stars": 616519,
       "repos": [
+        "ThornMinister31/Lossless-Scaling-Desktop",
         "ThornMinister31/Lossless-Scaling-Desktop",
         "ThornMinister31/Lossless-Scaling-Desktop",
         "RitOnchain/opentick",
@@ -87467,9 +88029,12 @@
       ]
     },
     "C++": {
-      "count": 171,
-      "total_stars": 855257,
+      "count": 174,
+      "total_stars": 881202,
       "repos": [
+        "rysana-os/ftlc",
+        "everettjf/PocketNT",
+        "tiann/iDroid",
         "rysana-os/ftlc",
         "everettjf/PocketNT",
         "tiann/iDroid",
@@ -87644,9 +88209,10 @@
       ]
     },
     "Swift": {
-      "count": 170,
-      "total_stars": 379134,
+      "count": 171,
+      "total_stars": 380558,
       "repos": [
+        "brocketdesign/cat-cursor",
         "brocketdesign/cat-cursor",
         "PycKamil/skyfall",
         "soci-art/3uFPSync-iOS",
@@ -87820,9 +88386,11 @@
       ]
     },
     "C": {
-      "count": 149,
-      "total_stars": 603850,
+      "count": 151,
+      "total_stars": 609390,
       "repos": [
+        "anomalyco/bloodshot",
+        "zhinea/tinydroid",
         "anomalyco/bloodshot",
         "whstudio123/ChipCell",
         "anomalyco/bloodshot",
@@ -87975,9 +88543,11 @@
       ]
     },
     "Go": {
-      "count": 128,
-      "total_stars": 192296,
+      "count": 130,
+      "total_stars": 200965,
       "repos": [
+        "yetone/alma",
+        "imetn/homelab-os",
         "yetone/alma",
         "yetone/alma",
         "web-casa/divemakeup",
@@ -88170,9 +88740,10 @@
       ]
     },
     "Kotlin": {
-      "count": 45,
-      "total_stars": 110118,
+      "count": 46,
+      "total_stars": 110216,
       "repos": [
+        "NarYuki/Droidmony",
         "ShintoKosei/Opusetta",
         "ShintoKosei/Opusetta",
         "ShintoKosei/Opusetta",
@@ -88400,9 +88971,10 @@
       ]
     },
     "Objective-C": {
-      "count": 16,
-      "total_stars": 9477,
+      "count": 17,
+      "total_stars": 10523,
       "repos": [
+        "Revealer-team/Terminus",
         "githubdulong/LCUpdateChecker",
         "lostfnm/hotd0g",
         "lostfnm/hotd0g",
@@ -88419,6 +88991,27 @@
         "nfzerox/VirtualMacOniPad",
         "nfzerox/VirtualMacOniPad",
         "nfzerox/VirtualMacOniPad"
+      ]
+    },
+    "CSS": {
+      "count": 15,
+      "total_stars": 10682,
+      "repos": [
+        "geliatikah/robrun",
+        "jualatikah/rob",
+        "gradetwo/shoujin",
+        "Jeremy200045/XuperTV-webOS-Desktop",
+        "aidenleads/css-animation-snippets",
+        "MetaMask-AI/metamask-desktop",
+        "MetaMask-AI/metamask-desktop",
+        "MetaMask-AI/metamask-desktop",
+        "s0xDk/refactoring-ui-skill",
+        "MetaMask-AI/metamask-desktop",
+        "s0xDk/refactoring-ui-skill",
+        "MetaMask-AI/metamask-desktop",
+        "MetaMask-AI/metamask-desktop",
+        "MetaMask-AI/metamask-desktop",
+        "spiritov/ds.css"
       ]
     },
     "HLSL": {
@@ -88440,26 +89033,6 @@
         "larpcity/larp",
         "larpcity/larp",
         "gamingwithhomie/larp"
-      ]
-    },
-    "CSS": {
-      "count": 14,
-      "total_stars": 9692,
-      "repos": [
-        "jualatikah/rob",
-        "gradetwo/shoujin",
-        "Jeremy200045/XuperTV-webOS-Desktop",
-        "aidenleads/css-animation-snippets",
-        "MetaMask-AI/metamask-desktop",
-        "MetaMask-AI/metamask-desktop",
-        "MetaMask-AI/metamask-desktop",
-        "s0xDk/refactoring-ui-skill",
-        "MetaMask-AI/metamask-desktop",
-        "s0xDk/refactoring-ui-skill",
-        "MetaMask-AI/metamask-desktop",
-        "MetaMask-AI/metamask-desktop",
-        "MetaMask-AI/metamask-desktop",
-        "spiritov/ds.css"
       ]
     },
     "Jupyter Notebook": {
@@ -88729,6 +89302,11 @@
     }
   },
   "date_stats": {
+    "2026-12-28": {
+      "count": 30,
+      "total_stars": 222861,
+      "ai_count": 0
+    },
     "2026-12-27": {
       "count": 30,
       "total_stars": 212797,
