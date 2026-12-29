@@ -1,9 +1,514 @@
 {
-  "last_updated": "2026-12-28T14:57:11.122248",
-  "total_repos": 4828,
-  "total_dates": 165,
+  "last_updated": "2026-12-29T14:04:38.321740",
+  "total_repos": 4857,
+  "total_dates": 166,
   "total_unique_languages": 43,
   "repos": [
+    {
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "stars": 11568,
+      "language": "Rust",
+      "created": "2026-12-24",
+      "topics": [],
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "stars": 7973,
+      "language": "Go",
+      "created": "2026-12-24",
+      "topics": [],
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "stars": 6480,
+      "language": "C",
+      "created": "2026-12-25",
+      "topics": [],
+      "description": "A code-first film studio written in Blood",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "stars": 4657,
+      "language": "JavaScript",
+      "created": "2026-12-25",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 3161,
+      "language": "Unknown",
+      "created": "2026-12-26",
+      "topics": [
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free",
+        "image-to-video-ai",
+        "uncensored-ai-chat",
+        "uncensored-ai-image-video-generator",
+        "unrestricted-ai",
+        "unrestricted-ai-image-generator",
+        "unrestricted-ai-video-generator",
+        "wan-nsfw"
+      ],
+      "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "stars": 2951,
+      "language": "JavaScript",
+      "created": "2026-12-23",
+      "topics": [
+        "anthropic",
+        "anthropic-claude",
+        "claude",
+        "claude-code",
+        "network",
+        "network-analysis",
+        "network-security",
+        "reverse-enginnering"
+      ],
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 2089,
+      "language": "C++",
+      "created": "2026-12-26",
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11",
+        "windows-on-arm",
+        "x64",
+        "x86"
+      ],
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "stars": 1998,
+      "language": "C++",
+      "created": "2026-12-25",
+      "topics": [],
+      "description": "FTLC is a C and C++ compiler",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "stars": 1957,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "topics": [
+        "accessibility",
+        "canada",
+        "city-guide",
+        "classifieds",
+        "english-language",
+        "local-news",
+        "newcomers",
+        "offline-first",
+        "progressive-web-app",
+        "public-transit",
+        "russian-language",
+        "toronto",
+        "weather"
+      ],
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "stars": 1602,
+      "language": "Swift",
+      "created": "2026-12-25",
+      "topics": [
+        "cat",
+        "cursor",
+        "macos",
+        "menubar-app",
+        "swift"
+      ],
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "stars": 1570,
+      "language": "TypeScript",
+      "created": "2026-12-29",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ],
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "cihataykas/talktofit-3d-exercises",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "stars": 1528,
+      "language": "Python",
+      "created": "2026-12-23",
+      "topics": [],
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "stars": 1486,
+      "language": "C",
+      "created": "2026-12-28",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1267,
+      "language": "Python",
+      "created": "2026-12-24",
+      "topics": [
+        "claude-code",
+        "claude-skills",
+        "paywall",
+        "pricing",
+        "subscriptions"
+      ],
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "imetn/homelab-os",
+      "url": "https://github.com/imetn/homelab-os",
+      "stars": 1186,
+      "language": "Go",
+      "created": "2026-12-23",
+      "topics": [
+        "homelab",
+        "mihomo",
+        "openwrt",
+        "router",
+        "self-hosted"
+      ],
+      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+      "stars": 1126,
+      "language": "Python",
+      "created": "2026-12-25",
+      "topics": [],
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Revealer-team/Terminus",
+      "url": "https://github.com/Revealer-team/Terminus",
+      "stars": 1105,
+      "language": "Objective-C",
+      "created": "2026-12-25",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "stars": 1077,
+      "language": "Kotlin",
+      "created": "2026-12-28",
+      "topics": [],
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "geliatikah/robrun",
+      "url": "https://github.com/geliatikah/robrun",
+      "stars": 1057,
+      "language": "CSS",
+      "created": "2026-12-23",
+      "topics": [
+        "download-rob-run-cheat",
+        "rob-run-cheat-overlay"
+      ],
+      "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "AgentlyLabs/OpenFactory",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "stars": 1027,
+      "language": "JavaScript",
+      "created": "2026-12-24",
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
+      ],
+      "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "date": "2026-12-29",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+      "url": "https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+      "stars": 1000,
+      "language": "HTML",
+      "created": "2026-12-29",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "date": "2026-12-29",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Hyori14/Test",
+      "url": "https://github.com/Hyori14/Test",
+      "stars": 336,
+      "language": "Unknown",
+      "created": "2026-12-29",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-29",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "stars": 223,
+      "language": "Lean",
+      "created": "2026-12-29",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-29",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "rileycx/better-microcopy",
+      "url": "https://github.com/rileycx/better-microcopy",
+      "stars": 115,
+      "language": "Python",
+      "created": "2026-12-29",
+      "topics": [],
+      "description": "A skill for coding agents to write clearer button labels, dialogs, and error messages.",
+      "date": "2026-12-29",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 46746,
+      "language": "Python",
+      "created": "2026-12-15",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "date": "2026-12-29",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "stars": 41677,
+      "language": "Rust",
+      "created": "2026-12-02",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "date": "2026-12-29",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "stars": 34256,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "topics": [],
+      "description": "",
+      "date": "2026-12-29",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "stars": 26021,
+      "language": "Unknown",
+      "created": "2026-12-19",
+      "topics": [],
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+      "date": "2026-12-29",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 23092,
+      "language": "C++",
+      "created": "2026-12-09",
+      "topics": [
+        "android",
+        "homeview",
+        "ios",
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
+      ],
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "date": "2026-12-29",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
@@ -82737,6 +83242,15 @@
     }
   ],
   "metadata": {
+    "2026-12-29": {
+      "ai_relevant_count": 7,
+      "top_ai_pick": {
+        "name": "yetone/alma",
+        "url": "https://github.com/yetone/alma",
+        "stars": 7973,
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+      }
+    },
     "2026-12-28": {
       "ai_relevant_count": 8,
       "top_ai_pick": {
@@ -84215,9 +84729,14 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1359,
-      "total_stars": 6326010,
+      "count": 1364,
+      "total_stars": 6376792,
       "repos": [
+        "cihataykas/talktofit-3d-exercises",
+        "adaptyteam/paywall-expert",
+        "Symbolia-Assurance/hybrid-cls-v2",
+        "rileycx/better-microcopy",
+        "walidboulanouar/freefall",
         "cihataykas/talktofit-3d-exercises",
         "adaptyteam/paywall-expert",
         "khang99kl/ai-pentest",
@@ -85580,9 +86099,10 @@
       ]
     },
     "TypeScript": {
-      "count": 743,
-      "total_stars": 7946425,
+      "count": 744,
+      "total_stars": 7947995,
       "repos": [
+        "andrew-babo/gflow4ai",
         "Scouteosnips/stellar-data-recovery2026build",
         "Sudhendra/pretrain-index",
         "Sudhendra/pretrain-index",
@@ -86329,9 +86849,13 @@
       ]
     },
     "JavaScript": {
-      "count": 533,
-      "total_stars": 2186656,
+      "count": 537,
+      "total_stars": 2197248,
       "repos": [
+        "context-dot-dev/blood-browser",
+        "LiteLoaderCC/LiteloaderCC",
+        "canaone-ca/canada-one",
+        "AgentlyLabs/OpenFactory",
         "context-dot-dev/blood-browser",
         "LiteLoaderCC/LiteloaderCC",
         "canaone-ca/canada-one",
@@ -86868,9 +87392,12 @@
       ]
     },
     "Rust": {
-      "count": 473,
-      "total_stars": 5082988,
+      "count": 476,
+      "total_stars": 5170489,
       "repos": [
+        "fursonek/smooth",
+        "wrong-nebula/sculta",
+        "anthropics/rattle",
         "fursonek/smooth",
         "erfanzar/inferrax",
         "wrong-nebula/sculta",
@@ -87347,9 +87874,12 @@
       ]
     },
     "Unknown": {
-      "count": 446,
-      "total_stars": 565103,
+      "count": 449,
+      "total_stars": 594621,
       "repos": [
+        "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "Hyori14/Test",
+        "the-shop/mitnc",
         "arezoumarita2-spec/ai-image-video-generators-no-filter",
         "User-fpj/-NSFW-AI-Image-Video-Generator",
         "AlbionDevTeam/albion-security-disclosure",
@@ -87799,9 +88329,10 @@
       ]
     },
     "HTML": {
-      "count": 224,
-      "total_stars": 616519,
+      "count": 225,
+      "total_stars": 617519,
       "repos": [
+        "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
         "ThornMinister31/Lossless-Scaling-Desktop",
         "ThornMinister31/Lossless-Scaling-Desktop",
         "ThornMinister31/Lossless-Scaling-Desktop",
@@ -88029,9 +88560,12 @@
       ]
     },
     "C++": {
-      "count": 174,
-      "total_stars": 881202,
+      "count": 177,
+      "total_stars": 908381,
       "repos": [
+        "everettjf/PocketNT",
+        "rysana-os/ftlc",
+        "tiann/iDroid",
         "rysana-os/ftlc",
         "everettjf/PocketNT",
         "tiann/iDroid",
@@ -88209,9 +88743,10 @@
       ]
     },
     "Swift": {
-      "count": 171,
-      "total_stars": 380558,
+      "count": 172,
+      "total_stars": 382160,
       "repos": [
+        "brocketdesign/cat-cursor",
         "brocketdesign/cat-cursor",
         "brocketdesign/cat-cursor",
         "PycKamil/skyfall",
@@ -88386,9 +88921,11 @@
       ]
     },
     "C": {
-      "count": 151,
-      "total_stars": 609390,
+      "count": 153,
+      "total_stars": 617356,
       "repos": [
+        "anomalyco/bloodshot",
+        "zhinea/tinydroid",
         "anomalyco/bloodshot",
         "zhinea/tinydroid",
         "anomalyco/bloodshot",
@@ -88543,9 +89080,11 @@
       ]
     },
     "Go": {
-      "count": 130,
-      "total_stars": 200965,
+      "count": 132,
+      "total_stars": 210124,
       "repos": [
+        "yetone/alma",
+        "imetn/homelab-os",
         "yetone/alma",
         "imetn/homelab-os",
         "yetone/alma",
@@ -88740,9 +89279,10 @@
       ]
     },
     "Kotlin": {
-      "count": 46,
-      "total_stars": 110216,
+      "count": 47,
+      "total_stars": 111293,
       "repos": [
+        "NarYuki/Droidmony",
         "NarYuki/Droidmony",
         "ShintoKosei/Opusetta",
         "ShintoKosei/Opusetta",
@@ -88841,9 +89381,10 @@
       ]
     },
     "Lean": {
-      "count": 35,
-      "total_stars": 185162,
+      "count": 36,
+      "total_stars": 185385,
       "repos": [
+        "constantterm/gln",
         "google-deepmind/formal-papers",
         "google-deepmind/formal-papers",
         "google-deepmind/formal-papers",
@@ -88971,9 +89512,10 @@
       ]
     },
     "Objective-C": {
-      "count": 17,
-      "total_stars": 10523,
+      "count": 18,
+      "total_stars": 11628,
       "repos": [
+        "Revealer-team/Terminus",
         "Revealer-team/Terminus",
         "githubdulong/LCUpdateChecker",
         "lostfnm/hotd0g",
@@ -88994,9 +89536,10 @@
       ]
     },
     "CSS": {
-      "count": 15,
-      "total_stars": 10682,
+      "count": 16,
+      "total_stars": 11739,
       "repos": [
+        "geliatikah/robrun",
         "geliatikah/robrun",
         "jualatikah/rob",
         "gradetwo/shoujin",
@@ -89302,6 +89845,11 @@
     }
   },
   "date_stats": {
+    "2026-12-29": {
+      "count": 29,
+      "total_stars": 230331,
+      "ai_count": 0
+    },
     "2026-12-28": {
       "count": 30,
       "total_stars": 222861,
