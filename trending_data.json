@@ -1,9 +1,593 @@
 {
-  "last_updated": "2026-12-31T13:34:08.520586",
-  "total_repos": 4916,
-  "total_dates": 168,
+  "last_updated": "2027-01-01T14:01:25.030247",
+  "total_repos": 4946,
+  "total_dates": 169,
   "total_unique_languages": 44,
   "repos": [
+    {
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "stars": 4947,
+      "language": "Rust",
+      "created": "2026-12-28",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 4894,
+      "language": "C++",
+      "created": "2026-12-26",
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11",
+        "windows-on-arm",
+        "x64",
+        "x86"
+      ],
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "stars": 4753,
+      "language": "Python",
+      "created": "2026-12-30",
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev",
+        "godot",
+        "godot4",
+        "normal-mapping",
+        "pillow",
+        "pixel-art",
+        "python",
+        "sprite-animation",
+        "sprite-sheet",
+        "sprites",
+        "weather-effects"
+      ],
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "stars": 3534,
+      "language": "Kotlin",
+      "created": "2026-12-28",
+      "topics": [],
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "stars": 3088,
+      "language": "Lean",
+      "created": "2026-12-29",
+      "topics": [],
+      "description": "",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "stars": 2184,
+      "language": "Python",
+      "created": "2026-12-29",
+      "topics": [],
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "stars": 2165,
+      "language": "TypeScript",
+      "created": "2026-12-29",
+      "topics": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ],
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "stars": 1798,
+      "language": "JavaScript",
+      "created": "2026-12-28",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ],
+      "description": "Endless honeypot maze for AI attack agents",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "stars": 1647,
+      "language": "Unknown",
+      "created": "2026-12-29",
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "WindySha/WinDroid",
+      "url": "https://github.com/WindySha/WinDroid",
+      "stars": 1415,
+      "language": "C++",
+      "created": "2026-12-28",
+      "topics": [],
+      "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "stars": 1394,
+      "language": "TypeScript",
+      "created": "2026-12-26",
+      "topics": [],
+      "description": "An anime character built from code in Clay Engine",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "EddizEge/nobody",
+      "url": "https://github.com/EddizEge/nobody",
+      "stars": 1281,
+      "language": "TypeScript",
+      "created": "2026-12-27",
+      "topics": [
+        "claude",
+        "creative-coding",
+        "digital-human",
+        "hair-rendering",
+        "physics-simulation",
+        "procedural-generation",
+        "simulation",
+        "single-file",
+        "skin-rendering",
+        "soft-body",
+        "typescript",
+        "web-audio",
+        "webgpu",
+        "wgsl"
+      ],
+      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/switchblade",
+      "url": "https://github.com/anomalyco/switchblade",
+      "stars": 1272,
+      "language": "C",
+      "created": "2026-12-28",
+      "topics": [
+        "clipboard-manager",
+        "desktop-search",
+        "launcher",
+        "linux",
+        "macos",
+        "webassembly"
+      ],
+      "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "farrashaykar/not-just-x",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "stars": 1194,
+      "language": "JavaScript",
+      "created": "2026-12-28",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "anti-slop",
+        "chinese",
+        "claude-code-plugin",
+        "claude-skills",
+        "code-quality",
+        "developer-tools",
+        "french",
+        "humanizer",
+        "indonesian",
+        "japanese",
+        "korean",
+        "mandarin",
+        "mcp",
+        "multilingual",
+        "nlp",
+        "prompt-engineering",
+        "skill",
+        "ux-writing"
+      ],
+      "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "AffPapa/Kaban",
+      "url": "https://github.com/AffPapa/Kaban",
+      "stars": 1180,
+      "language": "Swift",
+      "created": "2026-12-30",
+      "topics": [
+        "appkit",
+        "apple-silicon",
+        "browser",
+        "browser-profiles",
+        "imap",
+        "macos",
+        "notes",
+        "privacy",
+        "productivity",
+        "proxy",
+        "spreadsheets",
+        "swift",
+        "swiftui",
+        "webkit"
+      ],
+      "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "Spynovastaple/Lossless-Scaling-Desktop",
+      "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+      "stars": 1156,
+      "language": "HTML",
+      "created": "2026-12-30",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "34306/jinsb",
+      "url": "https://github.com/34306/jinsb",
+      "stars": 1137,
+      "language": "Assembly",
+      "created": "2026-12-30",
+      "topics": [],
+      "description": "a random injection tool for sb and apps",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "xraymemory/shrooms.md",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "stars": 1130,
+      "language": "Unknown",
+      "created": "2026-12-30",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "prompts",
+        "soul-md"
+      ],
+      "description": "LOG IN, TURN ON, FREAK OUT",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "stlin256/paper-broadside",
+      "url": "https://github.com/stlin256/paper-broadside",
+      "stars": 1030,
+      "language": "JavaScript",
+      "created": "2026-12-29",
+      "topics": [],
+      "description": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "destacalestari56/wan-motion-review",
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "stars": 996,
+      "language": "Unknown",
+      "created": "2026-12-31",
+      "topics": [
+        "image-to-video",
+        "text-to-video-generation",
+        "video-generation",
+        "wan-nsfw",
+        "wan2-2"
+      ],
+      "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "date": "2027-01-01",
+      "section": "weekly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+      "url": "https://github.com/codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+      "stars": 603,
+      "language": "Unknown",
+      "created": "2027-01-01",
+      "topics": [
+        "grand-theft-auto",
+        "grand-theft-auto-v",
+        "grandtheftauto",
+        "grandtheftauto5",
+        "gta-5-enhanced-mod-menu-portable",
+        "gta-6-build",
+        "gta-6-for-pc",
+        "gta-6-vodka",
+        "gta-v-legacy",
+        "gta-v-windows",
+        "gta-vi-console",
+        "gta-vi-for-pc",
+        "gta6-console-emulator",
+        "gta6-pc-port-windows",
+        "gta6-vodka",
+        "gta6-x64-build",
+        "vice-city-port"
+      ],
+      "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+      "date": "2027-01-01",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "achimala/superdream",
+      "url": "https://github.com/achimala/superdream",
+      "stars": 425,
+      "language": "Swift",
+      "created": "2027-01-01",
+      "topics": [],
+      "description": "An iOS emulator that gives classic games modern graphics.",
+      "date": "2027-01-01",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "stars": 356,
+      "language": "Python",
+      "created": "2027-01-01",
+      "topics": [
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "claude-code",
+        "developer-tools",
+        "free-ai-api",
+        "free-apis",
+        "free-tier",
+        "llm",
+        "mcp",
+        "openai-compatible",
+        "osint",
+        "serp-api",
+        "web-scraping"
+      ],
+      "description": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+      "date": "2027-01-01",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "koalabrezo/ValEngine",
+      "url": "https://github.com/koalabrezo/ValEngine",
+      "stars": 290,
+      "language": "C++",
+      "created": "2027-01-01",
+      "topics": [],
+      "description": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+      "date": "2027-01-01",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/blood-sound",
+      "url": "https://github.com/anomalyco/blood-sound",
+      "stars": 231,
+      "language": "C",
+      "created": "2027-01-01",
+      "topics": [],
+      "description": "A code-first sound studio written in Blood",
+      "date": "2027-01-01",
+      "section": "daily",
+      "is_ai_dev": false
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "stars": 48571,
+      "language": "Python",
+      "created": "2026-12-15",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "date": "2027-01-01",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "stars": 34808,
+      "language": "Rust",
+      "created": "2026-12-17",
+      "topics": [],
+      "description": "",
+      "date": "2027-01-01",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "stars": 34090,
+      "language": "C",
+      "created": "2026-12-12",
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "description": "A stupidly fast language for building anything.",
+      "date": "2027-01-01",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "stars": 26750,
+      "language": "Unknown",
+      "created": "2026-12-19",
+      "topics": [],
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+      "date": "2027-01-01",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "stars": 25292,
+      "language": "C++",
+      "created": "2026-12-09",
+      "topics": [
+        "android",
+        "homeview",
+        "ios",
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
+      ],
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "date": "2027-01-01",
+      "section": "monthly",
+      "is_ai_dev": false
+    },
     {
       "name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
@@ -84311,6 +84895,15 @@
     }
   ],
   "metadata": {
+    "2027-01-01": {
+      "ai_relevant_count": 10,
+      "top_ai_pick": {
+        "name": "DeadInternetStudios/wet-pixels",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "stars": 4753,
+        "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+      }
+    },
     "2026-12-31": {
       "ai_relevant_count": 7,
       "top_ai_pick": {
@@ -85816,9 +86409,13 @@
   },
   "language_stats": {
     "Python": {
-      "count": 1371,
-      "total_stars": 6479379,
+      "count": 1375,
+      "total_stars": 6535243,
       "repos": [
+        "DeadInternetStudios/wet-pixels",
+        "mino-minomushi/NatuPy",
+        "7shdcd77cb-ship-it/awesome-free-ai-apis",
+        "walidboulanouar/freefall",
         "DeadInternetStudios/wet-pixels",
         "Symbolia-Assurance/hybrid-cls-v2",
         "walidboulanouar/freefall",
@@ -87193,9 +87790,12 @@
       ]
     },
     "TypeScript": {
-      "count": 750,
-      "total_stars": 7957091,
+      "count": 753,
+      "total_stars": 7961931,
       "repos": [
+        "andrew-babo/gflow4ai",
+        "andrewtdiz/anime-pilot",
+        "EddizEge/nobody",
         "andrew-babo/gflow4ai",
         "andrewtdiz/anime-pilot",
         "EddizEge/nobody",
@@ -87949,9 +88549,12 @@
       ]
     },
     "JavaScript": {
-      "count": 542,
-      "total_stars": 2212605,
+      "count": 545,
+      "total_stars": 2216627,
       "repos": [
+        "colombo-77/Trapman",
+        "farrashaykar/not-just-x",
+        "stlin256/paper-broadside",
         "context-dot-dev/blood-browser",
         "colombo-77/Trapman",
         "context-dot-dev/blood-browser",
@@ -88497,9 +89100,11 @@
       ]
     },
     "Rust": {
-      "count": 485,
-      "total_stars": 5344491,
+      "count": 487,
+      "total_stars": 5384246,
       "repos": [
+        "zhinea/tinydroid",
+        "anthropics/rattle",
         "zhinea/tinydroid",
         "AliSharjeell/BUADive",
         "heartypicket/solana-rust-arbitrage-bot",
@@ -88988,9 +89593,14 @@
       ]
     },
     "Unknown": {
-      "count": 454,
-      "total_stars": 648100,
+      "count": 459,
+      "total_stars": 679226,
       "repos": [
+        "anomalyco/bleed",
+        "xraymemory/shrooms.md",
+        "destacalestari56/wan-motion-review",
+        "codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+        "the-shop/mitnc",
         "DavidBellamy/claude-sift-beacon-evidence",
         "muzammilbraingames/GTA-6-PC",
         "the-shop/mitnc",
@@ -89448,9 +90058,10 @@
       ]
     },
     "HTML": {
-      "count": 227,
-      "total_stars": 619828,
+      "count": 228,
+      "total_stars": 620984,
       "repos": [
+        "Spynovastaple/Lossless-Scaling-Desktop",
         "Spynovastaple/Lossless-Scaling-Desktop",
         "Shadowolattract/Lossless-Scaling-Desktop",
         "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
@@ -89681,9 +90292,13 @@
       ]
     },
     "C++": {
-      "count": 183,
-      "total_stars": 920984,
+      "count": 187,
+      "total_stars": 952875,
       "repos": [
+        "everettjf/PocketNT",
+        "WindySha/WinDroid",
+        "koalabrezo/ValEngine",
+        "tiann/iDroid",
         "everettjf/PocketNT",
         "rysana-os/ftlc",
         "WindySha/WinDroid",
@@ -89870,9 +90485,11 @@
       ]
     },
     "Swift": {
-      "count": 175,
-      "total_stars": 385814,
+      "count": 177,
+      "total_stars": 387419,
       "repos": [
+        "AffPapa/Kaban",
+        "achimala/superdream",
         "brocketdesign/cat-cursor",
         "KinGao294/voicedive",
         "brocketdesign/cat-cursor",
@@ -90051,9 +90668,12 @@
       ]
     },
     "C": {
-      "count": 159,
-      "total_stars": 694210,
+      "count": 162,
+      "total_stars": 729803,
       "repos": [
+        "anomalyco/switchblade",
+        "anomalyco/blood-sound",
+        "anomalyco/blood",
         "anomalyco/bloodshot",
         "anomalyco/switchblade",
         "anomalyco/blood",
@@ -90417,9 +91037,10 @@
       ]
     },
     "Kotlin": {
-      "count": 49,
-      "total_stars": 116672,
+      "count": 50,
+      "total_stars": 120206,
       "repos": [
+        "NarYuki/Droidmony",
         "NarYuki/Droidmony",
         "NarYuki/Droidmony",
         "NarYuki/Droidmony",
@@ -90521,9 +91142,10 @@
       ]
     },
     "Lean": {
-      "count": 38,
-      "total_stars": 190203,
+      "count": 39,
+      "total_stars": 193291,
       "repos": [
+        "constantterm/gln",
         "constantterm/gln",
         "constantterm/gln",
         "constantterm/gln",
@@ -90823,6 +91445,19 @@
         "bryllim/workout-guide"
       ]
     },
+    "Assembly": {
+      "count": 7,
+      "total_stars": 14075,
+      "repos": [
+        "34306/jinsb",
+        "alesha-pro/llm.asm",
+        "alesha-pro/llm.asm",
+        "alesha-pro/llm.asm",
+        "alesha-pro/llm.asm",
+        "tek-sys-hub/Rubix-lang",
+        "tek-sys-hub/Rubix-lang"
+      ]
+    },
     "TeX": {
       "count": 7,
       "total_stars": 22151,
@@ -90860,18 +91495,6 @@
         "x4gKing/Marzban-Node",
         "x4gKing/Marzban-Panel",
         "x4gKing/Marzban-Node"
-      ]
-    },
-    "Assembly": {
-      "count": 6,
-      "total_stars": 12938,
-      "repos": [
-        "alesha-pro/llm.asm",
-        "alesha-pro/llm.asm",
-        "alesha-pro/llm.asm",
-        "alesha-pro/llm.asm",
-        "tek-sys-hub/Rubix-lang",
-        "tek-sys-hub/Rubix-lang"
       ]
     },
     "Perl": {
@@ -90997,6 +91620,11 @@
     }
   },
   "date_stats": {
+    "2027-01-01": {
+      "count": 30,
+      "total_stars": 213611,
+      "ai_count": 0
+    },
     "2026-12-31": {
       "count": 30,
       "total_stars": 233251,
